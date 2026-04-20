@@ -1,0 +1,1168 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurum Motors - премиальный автосалон с готовым каталогом автомобилей: BMW, Mercedes-Benz, Audi, Porsche, Lexus, Toyota и Range Rover.">
+    <title>Aurum Motors | Автосалон премиум автомобилей</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#home" aria-label="Aurum Motors">
+            <span class="brand-mark"></span>
+            <span>Aurum Motors</span>
+        </a>
+        <nav class="nav" aria-label="Главная навигация">
+            <a href="#catalog">Каталог</a>
+            <a href="#about">О нас</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <a class="topbar-phone" href="tel:+996700123456">+996 (700) 123-456</a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-video-wrap" aria-hidden="true">
+                <video
+                    class="hero-video"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20S-Class%20%2854117378027%29.jpg?width=2200"
+                >
+                    <source src="https://assets.mixkit.co/videos/35540/35540-720.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="hero-content">
+                <span class="eyebrow">Премиальный автосалон | Бишкек</span>
+                <h1>Автосалон премиум автомобилей</h1>
+                <p class="hero-subtitle">Выберите автомобиль своей мечты</p>
+                <p class="hero-text">
+                    Подбираем автомобили для тех, кто ценит статус, технологии и безупречное состояние.
+                    Все модели в каталоге уже доступны к просмотру, покупке и быстрой выдаче.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#catalog">Смотреть каталог</a>
+                    <a class="btn btn-secondary" href="#contacts">Получить консультацию</a>
+                </div>
+            </div>
+
+            <aside class="hero-panel" aria-label="Преимущества автосалона">
+                <div class="hero-panel-head hero-swiper-head">
+                    <div>
+                        <span class="eyebrow eyebrow-dark">Избранные модели</span>
+                        <h2>Премиальная подборка</h2>
+                    </div>
+                    <div class="swiper-nav" aria-label="Навигация слайдера избранных автомобилей">
+                        <button class="swiper-button swiper-button-prev hero-swiper-prev" type="button" aria-label="Предыдущий слайд"></button>
+                        <button class="swiper-button swiper-button-next hero-swiper-next" type="button" aria-label="Следующий слайд"></button>
+                    </div>
+                </div>
+
+                <div class="swiper hero-showcase">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="hero-slide">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20S-Class%20%2854117378027%29.jpg?width=1400" alt="Mercedes-Benz S-Class S 580" loading="lazy">
+                                <div class="hero-slide-overlay">
+                                    <span class="hero-slide-badge">Флагман салона</span>
+                                    <h3>Mercedes-Benz S-Class S 580</h3>
+                                    <p class="hero-slide-price">$146,500</p>
+                                    <div class="hero-slide-meta">
+                                        <span>2024</span>
+                                        <span>503 л.с.</span>
+                                        <span>7 800 км</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="hero-slide">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20M5%20F90.jpg?width=1400" alt="BMW M5 Competition" loading="lazy">
+                                <div class="hero-slide-overlay">
+                                    <span class="hero-slide-badge">Максимум динамики</span>
+                                    <h3>BMW M5 Competition</h3>
+                                    <p class="hero-slide-price">$118,000</p>
+                                    <div class="hero-slide-meta">
+                                        <span>2023</span>
+                                        <span>625 л.с.</span>
+                                        <span>12 400 км</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="hero-slide">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Range%20Rover%20Sport%20%282024%29%20%2853986825574%29.jpg?width=1400" alt="Range Rover Sport P400" loading="lazy">
+                                <div class="hero-slide-overlay">
+                                    <span class="hero-slide-badge">Статус и комфорт</span>
+                                    <h3>Range Rover Sport P400</h3>
+                                    <p class="hero-slide-price">$128,900</p>
+                                    <div class="hero-slide-meta">
+                                        <span>2024</span>
+                                        <span>400 л.с.</span>
+                                        <span>5 700 км</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination hero-swiper-pagination"></div>
+                </div>
+
+                <div class="hero-metrics">
+                    <div class="metric-card">
+                        <strong>8</strong>
+                        <span>автомобилей в наличии</span>
+                    </div>
+                    <div class="metric-card">
+                        <strong>24/7</strong>
+                        <span>поддержка клиентов</span>
+                    </div>
+                    <div class="metric-card">
+                        <strong>1 день</strong>
+                        <span>на оформление сделки</span>
+                    </div>
+                    <div class="metric-card">
+                        <strong>100%</strong>
+                        <span>прозрачная история авто</span>
+                    </div>
+                </div>
+                <div class="hero-tags">
+                    <span>Trade-in</span>
+                    <span>Кредитование</span>
+                    <span>Детейлинг</span>
+                    <span>Гарантия</span>
+                </div>
+            </aside>
+        </section>
+
+        <section class="section spotlight">
+            <div class="spotlight-card">
+                <div>
+                    <span class="eyebrow">Премиум сервис</span>
+                    <h2>Автомобили, готовые к выдаче уже сегодня</h2>
+                </div>
+                <p>
+                    От динамичных спорт-седанов до роскошных внедорожников. Каждый автомобиль проходит
+                    комплексную проверку, подготовку кузова и детейлинг перед показом клиенту.
+                </p>
+            </div>
+        </section>
+
+        <section class="section brands" id="brands">
+            <div class="section-heading">
+                <span class="eyebrow">Марки автомобилей</span>
+                <h2>BMW, Mercedes-Benz и Tesla</h2>
+                <p>
+                    Три направления, которые чаще всего выбирают наши клиенты: динамичные BMW,
+                    статусные Mercedes-Benz и современные электрокары Tesla.
+                </p>
+            </div>
+
+            <div class="brands-grid">
+                <article class="brand-card brand-card-bmw">
+                    <div class="brand-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20M5%20F90.jpg?width=1600" alt="BMW M5 Competition, спортивный седан" loading="lazy">
+                        <div class="brand-overlay">
+                            <span class="brand-kicker">BMW</span>
+                            <h3>Спорт и характер на каждый день</h3>
+                            <div class="brand-stats">
+                                <span>M-серия</span>
+                                <span>xDrive</span>
+                                <span>Business Sport</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brand-card-body">
+                        <p>
+                            BMW выбирают за точную управляемость, мощные моторы и яркий M-дизайн.
+                            Особенно востребованы M5, X7 и динамичные модели для города и трассы.
+                        </p>
+                        <div class="brand-tags">
+                            <span>M5 Competition</span>
+                            <span>X7</span>
+                            <span>xDrive</span>
+                        </div>
+                        <a class="btn btn-card" href="#contacts">Подобрать BMW</a>
+                    </div>
+                </article>
+
+                <article class="brand-card brand-card-mercedes">
+                    <div class="brand-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20S-Class%20%2835956446034%29.jpg?width=1600" alt="Mercedes-Benz S-Class, представительский седан" loading="lazy">
+                        <div class="brand-overlay">
+                            <span class="brand-kicker">Mercedes-Benz</span>
+                            <h3>Комфорт бизнес-класса и статус</h3>
+                            <div class="brand-stats">
+                                <span>S-Class</span>
+                                <span>4MATIC</span>
+                                <span>Executive</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brand-card-body">
+                        <p>
+                            Mercedes-Benz это мягкий ход, тишина в салоне и премиальная отделка.
+                            Идеально для тех, кому важны комфорт, технологии и представительский образ.
+                        </p>
+                        <div class="brand-tags">
+                            <span>S-Class</span>
+                            <span>AMG Line</span>
+                            <span>4MATIC</span>
+                        </div>
+                        <a class="btn btn-card" href="#contacts">Подобрать Mercedes</a>
+                    </div>
+                </article>
+
+                <article class="brand-card brand-card-tesla">
+                    <div class="brand-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%20Y.jpg?width=1600" alt="Tesla Model Y, электрический кроссовер" loading="lazy">
+                        <div class="brand-overlay">
+                            <span class="brand-kicker">Tesla</span>
+                            <h3>Электро-драйв и современный стиль</h3>
+                            <div class="brand-stats">
+                                <span>Model Y</span>
+                                <span>Model 3</span>
+                                <span>EV</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brand-card-body">
+                        <p>
+                            Tesla подходит тем, кто хочет мгновенный отклик, тихий ход и цифровой интерьер.
+                            Поможем с подбором модели, комплектации и поставкой под заказ.
+                        </p>
+                        <div class="brand-tags">
+                            <span>Model Y</span>
+                            <span>Model 3</span>
+                            <span>Под заказ</span>
+                        </div>
+                        <a class="btn btn-card" href="#contacts">Запросить Tesla</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="catalog">
+            <div class="section-heading">
+                <span class="eyebrow">Каталог автомобилей</span>
+                <h2>Актуальные предложения</h2>
+                <p>
+                    В каталоге собраны автомобили премиального сегмента с реальными характеристиками,
+                    прописанными ценами и готовыми карточками для обращения в автосалон.
+                </p>
+            </div>
+
+            <div class="catalog-topline">
+                <p class="catalog-hint">Проведите карточки или нажмите на автомобиль, чтобы открыть его на весь экран.</p>
+                <div class="swiper-nav" aria-label="Навигация слайдера каталога">
+                    <button class="swiper-button swiper-button-prev catalog-swiper-prev" type="button" aria-label="Предыдущий автомобиль"></button>
+                    <button class="swiper-button swiper-button-next catalog-swiper-next" type="button" aria-label="Следующий автомобиль"></button>
+                </div>
+            </div>
+
+            <div class="swiper catalog-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="bmw-m5" tabindex="0" aria-haspopup="dialog" aria-label="Открыть подробную карточку BMW M5 Competition">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20M5%20F90.jpg?width=1400" alt="BMW M5 Competition" loading="lazy">
+                                <span class="car-badge">Спорт-седан</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>BMW M5 Competition</h3>
+                                    <p class="car-price">$118,000</p>
+                                </div>
+                                <p class="car-description">
+                                    Флагманский седан с агрессивной динамикой, полным приводом xDrive и премиальным салоном.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Год</span><strong>2023</strong></li>
+                                    <li><span>Двигатель</span><strong>4.4 V8 Twin Turbo</strong></li>
+                                    <li><span>Лошадиные силы</span><strong>625 л.с.</strong></li>
+                                    <li><span>Коробка передач</span><strong>8-ст. автомат</strong></li>
+                                    <li><span>Пробег</span><strong>12 400 км</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">Связаться</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="mercedes-s" tabindex="0" aria-haspopup="dialog" aria-label="Открыть подробную карточку Mercedes-Benz S-Class S 580">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20S-Class%20%2835956446034%29.jpg?width=1400" alt="Mercedes-Benz S-Class S 580 4MATIC" loading="lazy">
+                                <span class="car-badge">Люкс-седан</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Mercedes-Benz S-Class S 580</h3>
+                                    <p class="car-price">$146,500</p>
+                                </div>
+                                <p class="car-description">
+                                    Роскошный седан представительского класса с безупречной шумоизоляцией и новейшими опциями комфорта.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Год</span><strong>2024</strong></li>
+                                    <li><span>Двигатель</span><strong>4.0 V8 Biturbo</strong></li>
+                                    <li><span>Лошадиные силы</span><strong>503 л.с.</strong></li>
+                                    <li><span>Коробка передач</span><strong>9G-Tronic</strong></li>
+                                    <li><span>Пробег</span><strong>7 800 км</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">Связаться</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="audi-q8" tabindex="0" aria-haspopup="dialog" aria-label="Открыть подробную карточку Audi Q8 e-tron 55 quattro">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20Q8%20e-tron%20IMG%201905.jpg?width=1400" alt="Audi Q8 e-tron 55 quattro" loading="lazy">
+                                <span class="car-badge">Электро SUV</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Audi Q8 e-tron 55 quattro</h3>
+                                    <p class="car-price">$89,900</p>
+                                </div>
+                                <p class="car-description">
+                                    Полностью электрический кроссовер с фирменным комфортом Audi, полным приводом и высоким запасом хода.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Год</span><strong>2024</strong></li>
+                                    <li><span>Двигатель</span><strong>2 электромотора</strong></li>
+                                    <li><span>Лошадиные силы</span><strong>408 л.с.</strong></li>
+                                    <li><span>Коробка передач</span><strong>Редуктор 1-ступ.</strong></li>
+                                    <li><span>Пробег</span><strong>4 900 км</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">Связаться</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="land-cruiser" tabindex="0" aria-haspopup="dialog" aria-label="Открыть подробную карточку Toyota Land Cruiser 300 VX">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20Land%20Cruiser%20300%204x4%20VXR%202025.jpg?width=1400" alt="Toyota Land Cruiser 300 VX" loading="lazy">
+                                <span class="car-badge">Премиум SUV</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Toyota Land Cruiser 300 VX</h3>
+                                    <p class="car-price">$109,000</p>
+                                </div>
+                                <p class="car-description">
+                                    Надёжный внедорожник с мощным V6, просторным салоном и уверенным характером для города и трассы.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Год</span><strong>2024</strong></li>
+                                    <li><span>Двигатель</span><strong>3.5 V6 Twin Turbo</strong></li>
+                                    <li><span>Лошадиные силы</span><strong>415 л.с.</strong></li>
+                                    <li><span>Коробка передач</span><strong>10-ст. автомат</strong></li>
+                                    <li><span>Пробег</span><strong>9 600 км</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">Связаться</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="porsche-cayenne" tabindex="0" aria-haspopup="dialog" aria-label="Открыть подробную карточку Porsche Cayenne Coupe">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Porsche%20Cayenne%20%282020%29%20%2852721103013%29.jpg?width=1400" alt="Porsche Cayenne Coupe" loading="lazy">
+                                <span class="car-badge">Купе-кроссовер</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Porsche Cayenne Coupe</h3>
+                                    <p class="car-price">$102,400</p>
+                                </div>
+                                <p class="car-description">
+                                    Сбалансированный кроссовер Porsche для тех, кто хочет и спортивную динамику, и ежедневный комфорт.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Год</span><strong>2023</strong></li>
+                                    <li><span>Двигатель</span><strong>3.0 V6 Turbo</strong></li>
+                                    <li><span>Лошадиные силы</span><strong>353 л.с.</strong></li>
+                                    <li><span>Коробка передач</span><strong>8-ст. Tiptronic</strong></li>
+                                    <li><span>Пробег</span><strong>15 200 км</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">Связаться</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="lexus-lx" tabindex="0" aria-haspopup="dialog" aria-label="Открыть подробную карточку Lexus LX 600">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lexus%20LX%20600%20%282024%29%20%2853626699099%29.jpg?width=1400" alt="Lexus LX 600" loading="lazy">
+                                <span class="car-badge">Luxury SUV</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Lexus LX 600</h3>
+                                    <p class="car-price">$134,800</p>
+                                </div>
+                                <p class="car-description">
+                                    Комфорт бизнес-класса, высочайший уровень оснащения и мощность, созданная для дальних поездок.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Год</span><strong>2024</strong></li>
+                                    <li><span>Двигатель</span><strong>3.5 V6 Twin Turbo</strong></li>
+                                    <li><span>Лошадиные силы</span><strong>409 л.с.</strong></li>
+                                    <li><span>Коробка передач</span><strong>10-ст. автомат</strong></li>
+                                    <li><span>Пробег</span><strong>6 300 км</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">Связаться</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="bmw-x7" tabindex="0" aria-haspopup="dialog" aria-label="Открыть подробную карточку BMW X7 xDrive40i">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20X7.jpg?width=1400" alt="BMW X7 xDrive40i" loading="lazy">
+                                <span class="car-badge">Флагман SUV</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>BMW X7 xDrive40i</h3>
+                                    <p class="car-price">$97,500</p>
+                                </div>
+                                <p class="car-description">
+                                    Большой семейный кроссовер премиум-класса с просторным трёхрядным салоном и эффектной подачей.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Год</span><strong>2023</strong></li>
+                                    <li><span>Двигатель</span><strong>3.0 I6 Turbo</strong></li>
+                                    <li><span>Лошадиные силы</span><strong>381 л.с.</strong></li>
+                                    <li><span>Коробка передач</span><strong>8-ст. Steptronic</strong></li>
+                                    <li><span>Пробег</span><strong>11 100 км</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">Связаться</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="range-rover" tabindex="0" aria-haspopup="dialog" aria-label="Открыть подробную карточку Range Rover Sport P400">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Range%20Rover%20Sport%20%282024%29%20%2853986825574%29.jpg?width=1400" alt="Range Rover Sport P400" loading="lazy">
+                                <span class="car-badge">Luxury Performance</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Range Rover Sport P400</h3>
+                                    <p class="car-price">$128,900</p>
+                                </div>
+                                <p class="car-description">
+                                    Элегантный внедорожник с мощной мягко-гибридной системой, точной управляемостью и статусным обликом.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Год</span><strong>2024</strong></li>
+                                    <li><span>Двигатель</span><strong>3.0 MHEV Turbo</strong></li>
+                                    <li><span>Лошадиные силы</span><strong>400 л.с.</strong></li>
+                                    <li><span>Коробка передач</span><strong>8-ст. автомат</strong></li>
+                                    <li><span>Пробег</span><strong>5 700 км</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">Связаться</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="swiper-pagination catalog-swiper-pagination"></div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="about-copy">
+                <span class="eyebrow">О нас</span>
+                <h2>Премиальный подход к каждой сделке</h2>
+                <p>
+                    Aurum Motors - автосалон премиальных автомобилей с акцентом на прозрачность, эстетику и сервис.
+                    Мы предлагаем автомобили в наличии, помогаем с подбором, оформляем trade-in, кредитование и
+                    сопровождаем клиента от первого звонка до передачи ключей.
+                </p>
+                <p>
+                    Наша задача - сделать покупку автомобиля спокойной и понятной: без скрытых условий, без пустых
+                    обещаний и без необходимости что-то додумывать самостоятельно.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <article class="feature-card">
+                    <h3>Проверенные автомобили</h3>
+                    <p>Каждый автомобиль проходит диагностику, предпродажную подготовку и проверку истории.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Персональный менеджер</h3>
+                    <p>Сопровождаем клиента на всех этапах: подбор, бронь, оформление, выдача и постпродажный сервис.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Финансовые решения</h3>
+                    <p>Предлагаем выгодные условия кредитования, страхования и программу обмена вашего автомобиля.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Готовность к открытию</h3>
+                    <p>Каталог, цены, фото, характеристики и контактные точки уже заполнены и готовы к работе.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact" id="contacts">
+            <div class="contact-panel">
+                <span class="eyebrow">Контакты</span>
+                <h2>Приезжайте на персональный показ</h2>
+                <p>
+                    Покажем автомобили вживую, подготовим персональное предложение и ответим на все вопросы по покупке,
+                    обмену и финансированию.
+                </p>
+
+                <div class="contact-list">
+                    <a class="contact-item" href="tel:+996700123456">
+                        <span class="contact-label">Телефон</span>
+                        <strong>+996 (700) 123-456</strong>
+                    </a>
+                    <a class="contact-item" href="mailto:sales@aurummotors.kg">
+                        <span class="contact-label">Email</span>
+                        <strong>sales@aurummotors.kg</strong>
+                    </a>
+                    <div class="contact-item">
+                        <span class="contact-label">Адрес</span>
+                        <strong>г. Бишкек, пр. Чуй, 185</strong>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Режим работы</span>
+                        <strong>Пн-Вс: 09:00 - 21:00</strong>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+                <h3>Оставить заявку</h3>
+                <div class="form-row">
+                    <label>
+                        Имя
+                        <input type="text" name="name" placeholder="Ваше имя">
+                    </label>
+                    <label>
+                        Телефон
+                        <input type="tel" name="phone" placeholder="+996 (___) ___-___">
+                    </label>
+                </div>
+                <div class="form-row">
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="you@example.com">
+                    </label>
+                    <label>
+                        Интересующая модель
+                        <select name="model">
+                            <option>BMW M5 Competition</option>
+                            <option>Mercedes-Benz S-Class S 580</option>
+                            <option>Audi Q8 e-tron 55 quattro</option>
+                            <option>Toyota Land Cruiser 300 VX</option>
+                            <option>Porsche Cayenne Coupe</option>
+                            <option>Lexus LX 600</option>
+                            <option>BMW X7 xDrive40i</option>
+                            <option>Range Rover Sport P400</option>
+                        </select>
+                    </label>
+                </div>
+                <label>
+                    Сообщение
+                    <textarea name="message" placeholder="Напишите, какой автомобиль вас заинтересовал и когда вам удобно приехать."></textarea>
+                </label>
+                <button class="btn btn-primary form-submit" type="submit">Отправить заявку</button>
+            </form>
+        </section>
+    </main>
+
+    <div class="car-modal" id="car-modal" aria-hidden="true">
+        <div class="car-modal-backdrop" data-close-modal></div>
+        <div class="car-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="car-modal-title">
+            <button class="car-modal-close" type="button" aria-label="Закрыть окно" data-close-modal>&times;</button>
+
+            <div class="car-modal-grid">
+                <div class="car-modal-media">
+                    <div class="swiper car-modal-gallery">
+                        <div class="swiper-wrapper" id="car-modal-gallery-wrapper"></div>
+                        <div class="car-modal-gallery-controls">
+                            <div class="swiper-nav" aria-label="Навигация галереи автомобиля">
+                                <button class="swiper-button swiper-button-prev car-modal-prev" type="button" aria-label="Предыдущая фотография"></button>
+                                <button class="swiper-button swiper-button-next car-modal-next" type="button" aria-label="Следующая фотография"></button>
+                            </div>
+                            <div class="swiper-pagination car-modal-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-modal-info">
+                    <span class="eyebrow car-modal-badge" id="car-modal-badge">Автомобиль</span>
+                    <p class="car-modal-status" id="car-modal-status">В наличии</p>
+                    <h2 id="car-modal-title">Название автомобиля</h2>
+                    <p class="car-modal-price" id="car-modal-price">$0</p>
+                    <p class="car-modal-lead" id="car-modal-lead"></p>
+
+                    <div class="car-modal-spec-grid" id="car-modal-specs"></div>
+
+                    <div class="car-modal-block">
+                        <h3>Описание</h3>
+                        <p class="car-modal-description" id="car-modal-description"></p>
+                    </div>
+
+                    <div class="car-modal-block">
+                        <h3>Подробные характеристики</h3>
+                        <ul class="car-modal-list" id="car-modal-details"></ul>
+                    </div>
+
+                    <div class="car-modal-block">
+                        <h3>Преимущества</h3>
+                        <ul class="car-modal-list" id="car-modal-features"></ul>
+                    </div>
+
+                    <div class="car-modal-actions">
+                        <a class="btn btn-primary" href="#contacts" data-close-modal>Записаться на показ</a>
+                        <a class="btn btn-secondary" href="#contacts" data-close-modal>Связаться с менеджером</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <a class="brand footer-brand" href="#home">
+                    <span class="brand-mark"></span>
+                    <span>Aurum Motors</span>
+                </a>
+                <p class="footer-text">
+                    Премиальные автомобили с безупречным сервисом, готовым каталогом и вниманием к каждой детали.
+                </p>
+            </div>
+
+            <div>
+                <h3>Ссылки</h3>
+                <div class="footer-links">
+                    <a href="#home">Главная</a>
+                    <a href="#catalog">Каталог</a>
+                    <a href="#about">О нас</a>
+                    <a href="#contacts">Контакты</a>
+                </div>
+            </div>
+
+            <div>
+                <h3>Контакты</h3>
+                <div class="footer-links">
+                    <a href="tel:+996700123456">+996 (700) 123-456</a>
+                    <a href="mailto:sales@aurummotors.kg">sales@aurummotors.kg</a>
+                    <span>г. Бишкек, пр. Чуй, 185</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aurum Motors. Все права защищены.</p>
+            <p class="footer-note">Фото автомобилей подключены по URL из открытых источников Wikimedia Commons.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        const heroShowcase = document.querySelector('.hero-showcase');
+        const catalogShowcase = document.querySelector('.catalog-swiper');
+        const carCards = document.querySelectorAll('.car-card[data-car-id]');
+        const carModal = document.getElementById('car-modal');
+        const carModalClose = carModal ? carModal.querySelector('.car-modal-close') : null;
+        const modalGalleryWrapper = document.getElementById('car-modal-gallery-wrapper');
+        const modalBadge = document.getElementById('car-modal-badge');
+        const modalStatus = document.getElementById('car-modal-status');
+        const modalTitle = document.getElementById('car-modal-title');
+        const modalPrice = document.getElementById('car-modal-price');
+        const modalLead = document.getElementById('car-modal-lead');
+        const modalSpecs = document.getElementById('car-modal-specs');
+        const modalDescription = document.getElementById('car-modal-description');
+        const modalDetails = document.getElementById('car-modal-details');
+        const modalFeatures = document.getElementById('car-modal-features');
+
+        const mediaUrl = (fileName, width = 1800) =>
+            `https://commons.wikimedia.org/wiki/Special:FilePath/${fileName}?width=${width}`;
+
+        const carCatalog = {
+            'bmw-m5': {
+                badge: 'Спорт-седан',
+                status: 'В наличии | Выдача за 1 день',
+                title: 'BMW M5 Competition',
+                price: '$118,000',
+                lead: 'Драйверский бизнес-седан с характером суперкара и повседневным комфортом премиум-класса.',
+                description: 'BMW M5 Competition подойдёт тем, кто хочет получить максимальную динамику без компромиссов по комфорту. Адаптивная подвеска, интеллектуальный полный привод M xDrive и мощный V8 делают эту модель одинаково убедительной и в городе, и на скоростной трассе.',
+                specs: [
+                    ['Год', '2023'],
+                    ['Двигатель', '4.4 V8 Twin Turbo'],
+                    ['Мощность', '625 л.с.'],
+                    ['Пробег', '12 400 км'],
+                    ['0-100 км/ч', '3.3 сек'],
+                    ['Привод', 'Полный xDrive']
+                ],
+                details: [
+                    'Коробка передач: 8-ступенчатый автомат M Steptronic',
+                    'Режимы движения с индивидуальной настройкой мотора, рулевого управления и подвески',
+                    'Карбоновые декоративные вставки и спортивные сиденья Merino',
+                    'Адаптивный круиз-контроль и ассистенты удержания в полосе',
+                    'Панорамная система камер и премиальная акустика'
+                ],
+                features: [
+                    'Идеальный выбор для тех, кто хочет максимальную мощность и представительский силуэт',
+                    'Точный руль и активный задний дифференциал дарят яркие эмоции за рулём',
+                    'Салон сочетает деловой стиль, современную мультимедиа и высокий уровень отделки'
+                ],
+                photos: [
+                    { src: mediaUrl('BMW%20M5%20F90.jpg'), alt: 'BMW M5 Competition, вид спереди' },
+                    { src: mediaUrl('BMW%20M5%20Competition.jpg'), alt: 'BMW M5 Competition, боковой ракурс' },
+                    { src: mediaUrl('BMW%20M5%20Competition%20%28F90%2C%202019%29%20%2852454487203%29.jpg'), alt: 'BMW M5 Competition, выставочный ракурс' }
+                ]
+            },
+            'mercedes-s': {
+                badge: 'Люкс-седан',
+                status: 'Флагман салона',
+                title: 'Mercedes-Benz S-Class S 580',
+                price: '$146,500',
+                lead: 'Представительский седан, созданный для безупречного комфорта, статуса и самых передовых технологий.',
+                description: 'S-Class S 580 делает акцент на плавность хода, шумоизоляцию и богатое оснащение. Эта модель ориентирована на клиентов, которым важно получить максимум комфорта на заднем и переднем ряду, а также современную цифровую архитектуру салона.',
+                specs: [
+                    ['Год', '2024'],
+                    ['Двигатель', '4.0 V8 Biturbo'],
+                    ['Мощность', '503 л.с.'],
+                    ['Пробег', '7 800 км'],
+                    ['0-100 км/ч', '4.4 сек'],
+                    ['Привод', '4MATIC']
+                ],
+                details: [
+                    'Коробка передач: 9G-Tronic',
+                    'Адаптивная пневматическая подвеска с режимами повышенного комфорта',
+                    'Пакет Executive с расширенной отделкой заднего ряда',
+                    'Система MBUX, проекционный дисплей и цифровая приборная панель',
+                    'Массаж, вентиляция сидений и премиальная акустика Burmester'
+                ],
+                features: [
+                    'Идеален для деловых поездок, трансферов и статуса первого автомобиля',
+                    'Высокий уровень шумоизоляции и плавности хода даже на плохом покрытии',
+                    'Передовые ассистенты безопасности и престижный внешний вид'
+                ],
+                photos: [
+                    { src: mediaUrl('Mercedes-Benz%20S-Class%20%2854117378027%29.jpg'), alt: 'Mercedes-Benz S-Class, актуальный кузов' },
+                    { src: mediaUrl('Mercedes-Benz%20S-Class%20%2835956446034%29.jpg'), alt: 'Mercedes-Benz S-Class, фронтальный ракурс' },
+                    { src: mediaUrl('Mercedes%20Benz%20S-class.%20%2823580546990%29.jpg'), alt: 'Mercedes-Benz S-Class, дополнительный ракурс' }
+                ]
+            },
+            'audi-q8': {
+                badge: 'Электро SUV',
+                status: 'Электромобиль с пробегом 4 900 км',
+                title: 'Audi Q8 e-tron 55 quattro',
+                price: '$89,900',
+                lead: 'Технологичный электрический кроссовер с тихим ходом, премиальной отделкой и уверенным полным приводом.',
+                description: 'Audi Q8 e-tron 55 quattro подойдёт тем, кто хочет пересесть на электромобиль без потери комфорта и статуса. Автомобиль обеспечивает мгновенный отклик, уверенную тягу и высокий уровень шумоизоляции даже на высокой скорости.',
+                specs: [
+                    ['Год', '2024'],
+                    ['Двигатель', '2 электромотора'],
+                    ['Мощность', '408 л.с.'],
+                    ['Пробег', '4 900 км'],
+                    ['Запас хода', 'до 500 км'],
+                    ['Привод', 'quattro']
+                ],
+                details: [
+                    'Коробка передач: одноступенчатый редуктор',
+                    'Поддержка быстрой зарядки постоянным током',
+                    'Панорамная камера, адаптивный круиз-контроль и матричная оптика',
+                    'Виртуальная приборная панель Audi Virtual Cockpit',
+                    'Премиальная шумоизоляция и просторный салон с современным интерфейсом'
+                ],
+                features: [
+                    'Экономичный городской и трассовый формат без компромиссов по уровню отделки',
+                    'Мгновенный электрический отклик и плавная тяга на любых скоростях',
+                    'Один из самых комфортных электрических SUV в своём классе'
+                ],
+                photos: [
+                    { src: mediaUrl('Audi%20Q8%20e-tron%20IMG%201905.jpg'), alt: 'Audi Q8 e-tron, боковой ракурс' },
+                    { src: mediaUrl('2024%20Audi%20Q8%20e-tron%2055%20quattro,%2006-08-2024.jpg'), alt: 'Audi Q8 e-tron, вид спереди' },
+                    { src: mediaUrl('Audi%20Q8%20e-tron%20IAA%202023%201X7A0616.jpg'), alt: 'Audi Q8 e-tron, выставочный ракурс' }
+                ]
+            },
+            'land-cruiser': {
+                badge: 'Премиум SUV',
+                status: 'Готов к показу сегодня',
+                title: 'Toyota Land Cruiser 300 VX',
+                price: '$109,000',
+                lead: 'Легендарный внедорожник с премиальным салоном, высокой надёжностью и запасом тяги для любых задач.',
+                description: 'Land Cruiser 300 VX остаётся одним из самых универсальных автомобилей в сегменте. Он комфортен в городе, внушителен на трассе и остаётся эталоном уверенности на сложном покрытии благодаря прочной конструкции и мощному битурбо V6.',
+                specs: [
+                    ['Год', '2024'],
+                    ['Двигатель', '3.5 V6 Twin Turbo'],
+                    ['Мощность', '415 л.с.'],
+                    ['Пробег', '9 600 км'],
+                    ['Клиренс', '230 мм'],
+                    ['Привод', 'Постоянный полный']
+                ],
+                details: [
+                    'Коробка передач: 10-ступенчатый автомат',
+                    'Премиальная отделка салона, вентиляция сидений и многозонный климат-контроль',
+                    'Система кругового обзора, контроль спуска и внедорожные режимы',
+                    'Большой багажник и удобный второй ряд для дальних поездок',
+                    'Прочная рама и высокий запас надёжности для сложных условий эксплуатации'
+                ],
+                features: [
+                    'Подходит и для семьи, и для бизнеса, и для путешествий вне асфальта',
+                    'Один из самых ликвидных SUV на рынке премиальных внедорожников',
+                    'Комфортный салон сочетается с настоящими внедорожными возможностями'
+                ],
+                photos: [
+                    { src: mediaUrl('Toyota%20Land%20Cruiser%20300%204x4%20VXR%202025.jpg'), alt: 'Toyota Land Cruiser 300, основной ракурс' },
+                    { src: mediaUrl('Toyota%20Land%20Cruiser%20300%204x4%20VXR%202022.jpg'), alt: 'Toyota Land Cruiser 300, дополнительный ракурс' },
+                    { src: mediaUrl('Toyota%20Land%20Cruiser%20300%204x4%20ZX%202025%20%284%29.jpg'), alt: 'Toyota Land Cruiser 300, фронтальный вид' }
+                ]
+            },
+            'porsche-cayenne': {
+                badge: 'Купе-кроссовер',
+                status: 'Сбалансированная спортивная модель',
+                title: 'Porsche Cayenne Coupe',
+                price: '$102,400',
+                lead: 'Спортивный кроссовер для тех, кто хочет стиль купе, драйв Porsche и комфорт на каждый день.',
+                description: 'Cayenne Coupe объединяет эмоции спортивного бренда и универсальность полноценного кроссовера. Он уверенно чувствует себя как в деловом городе, так и в дальних поездках, предлагая точную управляемость и качественную отделку.',
+                specs: [
+                    ['Год', '2023'],
+                    ['Двигатель', '3.0 V6 Turbo'],
+                    ['Мощность', '353 л.с.'],
+                    ['Пробег', '15 200 км'],
+                    ['0-100 км/ч', '6.0 сек'],
+                    ['Привод', 'Полный']
+                ],
+                details: [
+                    'Коробка передач: 8-ступенчатый Tiptronic S',
+                    'Спортивный силуэт Coupe с покатой линией крыши',
+                    'Адаптивная подвеска и несколько режимов движения',
+                    'Премиальная мультимедиа Porsche Communication Management',
+                    'Отличная шумоизоляция и плотная, точная обратная связь на руле'
+                ],
+                features: [
+                    'Яркий внешний вид и узнаваемый дизайн бренда Porsche',
+                    'Комфортный формат для ежедневной езды при сохранении спортивного характера',
+                    'Высокая ликвидность и премиальное позиционирование модели'
+                ],
+                photos: [
+                    { src: mediaUrl('Porsche%20Cayenne%20%282020%29%20%2852721103013%29.jpg'), alt: 'Porsche Cayenne Coupe, боковой ракурс' },
+                    { src: mediaUrl('Porsche%20Cayenne%20%282014%29%20%2852187020383%29.jpg'), alt: 'Porsche Cayenne, фронтальный ракурс' },
+                    { src: mediaUrl('Porsche%20Cayenne.%20%2850918326358%29.jpg'), alt: 'Porsche Cayenne, дополнительный ракурс' }
+                ]
+            },
+            'lexus-lx': {
+                badge: 'Luxury SUV',
+                status: 'Премиальный внедорожник в наличии',
+                title: 'Lexus LX 600',
+                price: '$134,800',
+                lead: 'Роскошный внедорожник для тех, кто хочет исключительный комфорт и внушительный запас прочности.',
+                description: 'Lexus LX 600 сочетает японский подход к качеству, мощный битурбо двигатель и представительский интерьер. Этот автомобиль отлично подходит для дальних поездок, семейного использования и статуса флагманского SUV.',
+                specs: [
+                    ['Год', '2024'],
+                    ['Двигатель', '3.5 V6 Twin Turbo'],
+                    ['Мощность', '409 л.с.'],
+                    ['Пробег', '6 300 км'],
+                    ['Крутящий момент', '650 Нм'],
+                    ['Привод', 'Полный']
+                ],
+                details: [
+                    'Коробка передач: 10-ступенчатый автомат',
+                    'Отделка салона натуральной кожей и мягкими материалами премиум-уровня',
+                    'Адаптивная подвеска и высокий комфорт на дальних маршрутах',
+                    'Круговой обзор, память сидений и набор современных ассистентов',
+                    'Большой запас пространства для пассажиров и багажа'
+                ],
+                features: [
+                    'Флагманский SUV с акцентом на комфорт, статус и надёжность',
+                    'Подходит для длинных путешествий и ежедневной представительской эксплуатации',
+                    'Высокий уровень оснащения уже в базовой конфигурации'
+                ],
+                photos: [
+                    { src: mediaUrl('Lexus%20LX%20600%20%282024%29%20%2853626699099%29.jpg'), alt: 'Lexus LX 600, боковой ракурс' },
+                    { src: mediaUrl('Lexus%20LX%20600%20%282024%29%20%2853625472387%29.jpg'), alt: 'Lexus LX 600, передний ракурс' },
+                    { src: mediaUrl('Lexus%20LX%20600%20%282022%29%20%2852129300534%29.jpg'), alt: 'Lexus LX 600, дополнительный ракурс' }
+                ]
+            },
+            'bmw-x7': {
+                badge: 'Флагман SUV',
+                status: 'Семиместный премиум SUV',
+                title: 'BMW X7 xDrive40i',
+                price: '$97,500',
+                lead: 'Просторный и статусный SUV для семьи, путешествий и деловых поездок с полным комфортом.',
+                description: 'BMW X7 xDrive40i предлагает редкое сочетание просторного трёхрядного салона, мягкой управляемости и современного дизайна. Это один из самых универсальных премиальных автомобилей для тех, кому нужен большой салон без потери имиджа.',
+                specs: [
+                    ['Год', '2023'],
+                    ['Двигатель', '3.0 I6 Turbo'],
+                    ['Мощность', '381 л.с.'],
+                    ['Пробег', '11 100 км'],
+                    ['Мест', '7'],
+                    ['Привод', 'xDrive']
+                ],
+                details: [
+                    'Коробка передач: 8-ступенчатый Steptronic',
+                    'Три полноценных ряда сидений и большой запас места для пассажиров',
+                    'Пневмоподвеска и высокий комфорт в городском и трассовом режиме',
+                    'Панорамная крыша, камеры кругового обзора и ассистенты парковки',
+                    'Современный цифровой интерфейс BMW с широким мультимедийным дисплеем'
+                ],
+                features: [
+                    'Подходит для большой семьи и для представительских задач',
+                    'Премиальная посадка, комфорт и престижный внешний вид',
+                    'Сочетает просторный салон и удобство ежедневной эксплуатации'
+                ],
+                photos: [
+                    { src: mediaUrl('BMW%20X7.jpg'), alt: 'BMW X7, основной ракурс' },
+                    { src: mediaUrl('BMW%20X7%20165429.jpg'), alt: 'BMW X7, ракурс у дилера' },
+                    { src: mediaUrl('BMW%20X7%20165455.jpg'), alt: 'BMW X7, дополнительная фотография' }
+                ]
+            },
+            'range-rover': {
+                badge: 'Luxury Performance',
+                status: 'Премиальный SUV в идеальном состоянии',
+                title: 'Range Rover Sport P400',
+                price: '$128,900',
+                lead: 'Стильный британский внедорожник с акцентом на статус, плавность хода и современную динамику.',
+                description: 'Range Rover Sport P400 сочетает визуальную строгость, высокий комфорт и сбалансированную управляемость. Модель отлично подходит для клиентов, которым нужен статусный SUV с премиальным интерьером и мощной гибридной поддержкой.',
+                specs: [
+                    ['Год', '2024'],
+                    ['Двигатель', '3.0 MHEV Turbo'],
+                    ['Мощность', '400 л.с.'],
+                    ['Пробег', '5 700 км'],
+                    ['0-100 км/ч', '5.5 сек'],
+                    ['Привод', 'Полный']
+                ],
+                details: [
+                    'Коробка передач: 8-ступенчатый автомат',
+                    'Пневматическая подвеска и несколько режимов движения',
+                    'Премиальная отделка салона, панорамная крыша и цифровая архитектура',
+                    'Адаптивный круиз-контроль, камеры, датчики и системы помощи водителю',
+                    'Мягко-гибридная силовая установка с хорошим откликом и высокой плавностью'
+                ],
+                features: [
+                    'Идеален для клиентов, которые ценят строгий современный дизайн и премиальный статус',
+                    'Комфортен в городе, на трассе и в загородных поездках',
+                    'Британский характер с уверенной управляемостью и высокой посадкой'
+                ],
+                photos: [
+                    { src: mediaUrl('Range%20Rover%20Sport%20%282024%29%20%2853986825574%29.jpg'), alt: 'Range Rover Sport P400, основной ракурс' },
+                    { src: mediaUrl('Range%20Rover%20Sport.jpg'), alt: 'Range Rover Sport, дополнительный ракурс' },
+                    { src: mediaUrl('Range-Rover-Sport.JPG'), alt: 'Range Rover Sport, ещё одна фотография' }
+                ]
+            }
+        };
+
+        let modalGallerySwiper = null;
+        let previousFocusedElement = null;
+
+        if (heroShowcase) {
+            new Swiper(heroShowcase, {
+                loop: true,
+                speed: 900,
+                grabCursor: true,
+                autoplay: {
+                    delay: 3800,
+                    disableOnInteraction: false
+                },
+                pagination: {
+                    el: '.hero-swiper-pagination',
+                    clickable: true
+                },
+                navigation: {
+                    nextEl: '.hero-swiper-next',
+                    prevEl: '.hero-swiper-prev'
+                }
+            });
+        }
+
+        if (catalogShowcase) {
+            new Swiper(catalogShowcase, {
+                loop: true,
+                speed: 750,
+                grabCursor: true,
+                spaceBetween: 16,
+                slidesPerView: 1.02,
+                pagination: {
+                    el: '.catalog-swiper-pagination',
+                    clickable: true
+                },
+                navigation: {
+                    nextEl: '.catalog-swiper-next',
+                    prevEl: '.catalog-swiper-prev'
+                },
+                breakpoints: {
+                    420: {
+                        slidesPerView: 1.08
+                    },
+                    640: {
+                        slidesPerView: 1.28,
+                        spaceBetween: 18
+                    },
+                    900: {
+                        slidesPerView: 2,
+                        spaceBetween: 20
+                    },
+                    1200: {
+                        slidesPerView: 3
+                    }
+                }
+            });
+        }
+
+        const renderSpecCards = (items) =>
+            items.map(([label, value]) => `
+                <div class="car-modal-spec-item">
+                    <span>${label}</span>
+                    <strong>${value}</strong>
+                </div>
+            `).join('');
+
+        const renderListItems = (items) =>
+            items.map((item) => `<li>${item}</li>`).join('');
+
+        const renderGallerySlides = (photos, title) =>
+            photos.map((photo, index) => `
+                <div class="swiper-slide">
+                    <figure class="car-modal-photo">
+                        <img src="${photo.src}" alt="${photo.alt}" loading="lazy">
+                        <figcaption>${title} · фото ${index + 1}</figcaption>
+                    </figure>
+                </div>
+            `).join('');
+
+        const renderGalleryAngleSlides = (photos) =>
+            photos.map((photo) => `
+                <div class="swiper-slide">
+                    <figure class="car-modal-photo">
+                        <img src="${photo.src}" alt="${photo.alt}" loading="lazy">
+                        <figcaption>${photo.alt}</figcaption>
+                    </figure>
+                </div>
+            `).join('');
+
+        const openCarModal = (carId, opener = null) => {
+            const car = carCatalog[carId];
+
+            if (!car || !carModal) {
+                return;
+            }
+
+            previousFocusedElement = opener || document.activeElement;
+
+            modalBadge.textContent = car.badge;
+            modalStatus.textContent = car.status;
+            modalTitle.textContent = car.title;
+            modalPrice.textContent = car.price;
+            modalLead.textContent = car.lead;
+            modalSpecs.innerHTML = renderSpecCards(car.specs);
+            modalDescription.textContent = car.description;
+            modalDetails.innerHTML = renderListItems(car.details);
+            modalFeatures.innerHTML = renderListItems(car.features);
+            modalGalleryWrapper.innerHTML = renderGalleryAngleSlides(car.photos);
+
+            if (modalGallerySwiper) {
+                modalGallerySwiper.destroy(true, true);
+                modalGallerySwiper = null;
+            }
+
+            carModal.classList.add('is-open');
+            carModal.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('modal-open');
+
+            requestAnimationFrame(() => {
+                modalGallerySwiper = new Swiper('.car-modal-gallery', {
+                    loop: car.photos.length > 1,
+                    speed: 700,
+                    spaceBetween: 16,
+                    pagination: {
+                        el: '.car-modal-pagination',
+                        clickable: true
+                    },
+                    navigation: {
+                        nextEl: '.car-modal-next',
+                        prevEl: '.car-modal-prev'
+                    }
+                });
+
+                if (carModalClose) {
+                    carModalClose.focus();
+                }
+            });
+        };
+
+        const closeCarModal = () => {
+            if (!carModal || !carModal.classList.contains('is-open')) {
+                return;
+            }
+
+            carModal.classList.remove('is-open');
+            carModal.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('modal-open');
+
+            if (modalGallerySwiper) {
+                modalGallerySwiper.destroy(true, true);
+                modalGallerySwiper = null;
+            }
+
+            modalGalleryWrapper.innerHTML = '';
+
+            if (previousFocusedElement instanceof HTMLElement) {
+                previousFocusedElement.focus();
+            }
+        };
+
+        carCards.forEach((card) => {
+            card.addEventListener('click', (event) => {
+                if (event.target.closest('.btn-card')) {
+                    return;
+                }
+
+                openCarModal(card.dataset.carId, card);
+            });
+
+            card.addEventListener('keydown', (event) => {
+                if (event.key !== 'Enter' && event.key !== ' ') {
+                    return;
+                }
+
+                if (event.target.closest('.btn-card')) {
+                    return;
+                }
+
+                event.preventDefault();
+                openCarModal(card.dataset.carId, card);
+            });
+        });
+
+        document.querySelectorAll('.btn-card').forEach((button) => {
+            button.addEventListener('click', (event) => {
+                event.stopPropagation();
+            });
+        });
+
+        document.querySelectorAll('[data-close-modal]').forEach((element) => {
+            element.addEventListener('click', closeCarModal);
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                closeCarModal();
+            }
+        });
+    </script>
+</body>
+</html>
+
+

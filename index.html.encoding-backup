@@ -1,0 +1,1168 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurum Motors - РїСЂРµРјРёР°Р»СЊРЅС‹Р№ Р°РІС‚РѕСЃР°Р»РѕРЅ СЃ РіРѕС‚РѕРІС‹Рј РєР°С‚Р°Р»РѕРіРѕРј Р°РІС‚РѕРјРѕР±РёР»РµР№: BMW, Mercedes-Benz, Audi, Porsche, Lexus, Toyota Рё Range Rover.">
+    <title>Aurum Motors | РђРІС‚РѕСЃР°Р»РѕРЅ РїСЂРµРјРёСѓРј Р°РІС‚РѕРјРѕР±РёР»РµР№</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#home" aria-label="Aurum Motors">
+            <span class="brand-mark"></span>
+            <span>Aurum Motors</span>
+        </a>
+        <nav class="nav" aria-label="Р“Р»Р°РІРЅР°СЏ РЅР°РІРёРіР°С†РёСЏ">
+            <a href="#catalog">РљР°С‚Р°Р»РѕРі</a>
+            <a href="#about">Рћ РЅР°СЃ</a>
+            <a href="#contacts">РљРѕРЅС‚Р°РєС‚С‹</a>
+        </nav>
+        <a class="topbar-phone" href="tel:+996700123456">+996 (700) 123-456</a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-video-wrap" aria-hidden="true">
+                <video
+                    class="hero-video"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20S-Class%20%2854117378027%29.jpg?width=2200"
+                >
+                    <source src="https://assets.mixkit.co/videos/35540/35540-720.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="hero-content">
+                <span class="eyebrow">РџСЂРµРјРёР°Р»СЊРЅС‹Р№ Р°РІС‚РѕСЃР°Р»РѕРЅ | Р‘РёС€РєРµРє</span>
+                <h1>РђРІС‚РѕСЃР°Р»РѕРЅ РїСЂРµРјРёСѓРј Р°РІС‚РѕРјРѕР±РёР»РµР№</h1>
+                <p class="hero-subtitle">Р’С‹Р±РµСЂРёС‚Рµ Р°РІС‚РѕРјРѕР±РёР»СЊ СЃРІРѕРµР№ РјРµС‡С‚С‹</p>
+                <p class="hero-text">
+                    РџРѕРґР±РёСЂР°РµРј Р°РІС‚РѕРјРѕР±РёР»Рё РґР»СЏ С‚РµС…, РєС‚Рѕ С†РµРЅРёС‚ СЃС‚Р°С‚СѓСЃ, С‚РµС…РЅРѕР»РѕРіРёРё Рё Р±РµР·СѓРїСЂРµС‡РЅРѕРµ СЃРѕСЃС‚РѕСЏРЅРёРµ.
+                    Р’СЃРµ РјРѕРґРµР»Рё РІ РєР°С‚Р°Р»РѕРіРµ СѓР¶Рµ РґРѕСЃС‚СѓРїРЅС‹ Рє РїСЂРѕСЃРјРѕС‚СЂСѓ, РїРѕРєСѓРїРєРµ Рё Р±С‹СЃС‚СЂРѕР№ РІС‹РґР°С‡Рµ.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#catalog">РЎРјРѕС‚СЂРµС‚СЊ РєР°С‚Р°Р»РѕРі</a>
+                    <a class="btn btn-secondary" href="#contacts">РџРѕР»СѓС‡РёС‚СЊ РєРѕРЅСЃСѓР»СЊС‚Р°С†РёСЋ</a>
+                </div>
+            </div>
+
+            <aside class="hero-panel" aria-label="РџСЂРµРёРјСѓС‰РµСЃС‚РІР° Р°РІС‚РѕСЃР°Р»РѕРЅР°">
+                <div class="hero-panel-head hero-swiper-head">
+                    <div>
+                        <span class="eyebrow eyebrow-dark">РР·Р±СЂР°РЅРЅС‹Рµ РјРѕРґРµР»Рё</span>
+                        <h2>РџСЂРµРјРёР°Р»СЊРЅР°СЏ РїРѕРґР±РѕСЂРєР°</h2>
+                    </div>
+                    <div class="swiper-nav" aria-label="РќР°РІРёРіР°С†РёСЏ СЃР»Р°Р№РґРµСЂР° РёР·Р±СЂР°РЅРЅС‹С… Р°РІС‚РѕРјРѕР±РёР»РµР№">
+                        <button class="swiper-button swiper-button-prev hero-swiper-prev" type="button" aria-label="РџСЂРµРґС‹РґСѓС‰РёР№ СЃР»Р°Р№Рґ"></button>
+                        <button class="swiper-button swiper-button-next hero-swiper-next" type="button" aria-label="РЎР»РµРґСѓСЋС‰РёР№ СЃР»Р°Р№Рґ"></button>
+                    </div>
+                </div>
+
+                <div class="swiper hero-showcase">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="hero-slide">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20S-Class%20%2854117378027%29.jpg?width=1400" alt="Mercedes-Benz S-Class S 580" loading="lazy">
+                                <div class="hero-slide-overlay">
+                                    <span class="hero-slide-badge">Р¤Р»Р°РіРјР°РЅ СЃР°Р»РѕРЅР°</span>
+                                    <h3>Mercedes-Benz S-Class S 580</h3>
+                                    <p class="hero-slide-price">$146,500</p>
+                                    <div class="hero-slide-meta">
+                                        <span>2024</span>
+                                        <span>503 Р».СЃ.</span>
+                                        <span>7 800 РєРј</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="hero-slide">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20M5%20F90.jpg?width=1400" alt="BMW M5 Competition" loading="lazy">
+                                <div class="hero-slide-overlay">
+                                    <span class="hero-slide-badge">РњР°РєСЃРёРјСѓРј РґРёРЅР°РјРёРєРё</span>
+                                    <h3>BMW M5 Competition</h3>
+                                    <p class="hero-slide-price">$118,000</p>
+                                    <div class="hero-slide-meta">
+                                        <span>2023</span>
+                                        <span>625 Р».СЃ.</span>
+                                        <span>12 400 РєРј</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="hero-slide">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Range%20Rover%20Sport%20%282024%29%20%2853986825574%29.jpg?width=1400" alt="Range Rover Sport P400" loading="lazy">
+                                <div class="hero-slide-overlay">
+                                    <span class="hero-slide-badge">РЎС‚Р°С‚СѓСЃ Рё РєРѕРјС„РѕСЂС‚</span>
+                                    <h3>Range Rover Sport P400</h3>
+                                    <p class="hero-slide-price">$128,900</p>
+                                    <div class="hero-slide-meta">
+                                        <span>2024</span>
+                                        <span>400 Р».СЃ.</span>
+                                        <span>5 700 РєРј</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination hero-swiper-pagination"></div>
+                </div>
+
+                <div class="hero-metrics">
+                    <div class="metric-card">
+                        <strong>8</strong>
+                        <span>Р°РІС‚РѕРјРѕР±РёР»РµР№ РІ РЅР°Р»РёС‡РёРё</span>
+                    </div>
+                    <div class="metric-card">
+                        <strong>24/7</strong>
+                        <span>РїРѕРґРґРµСЂР¶РєР° РєР»РёРµРЅС‚РѕРІ</span>
+                    </div>
+                    <div class="metric-card">
+                        <strong>1 РґРµРЅСЊ</strong>
+                        <span>РЅР° РѕС„РѕСЂРјР»РµРЅРёРµ СЃРґРµР»РєРё</span>
+                    </div>
+                    <div class="metric-card">
+                        <strong>100%</strong>
+                        <span>РїСЂРѕР·СЂР°С‡РЅР°СЏ РёСЃС‚РѕСЂРёСЏ Р°РІС‚Рѕ</span>
+                    </div>
+                </div>
+                <div class="hero-tags">
+                    <span>Trade-in</span>
+                    <span>РљСЂРµРґРёС‚РѕРІР°РЅРёРµ</span>
+                    <span>Р”РµС‚РµР№Р»РёРЅРі</span>
+                    <span>Р“Р°СЂР°РЅС‚РёСЏ</span>
+                </div>
+            </aside>
+        </section>
+
+        <section class="section spotlight">
+            <div class="spotlight-card">
+                <div>
+                    <span class="eyebrow">РџСЂРµРјРёСѓРј СЃРµСЂРІРёСЃ</span>
+                    <h2>РђРІС‚РѕРјРѕР±РёР»Рё, РіРѕС‚РѕРІС‹Рµ Рє РІС‹РґР°С‡Рµ СѓР¶Рµ СЃРµРіРѕРґРЅСЏ</h2>
+                </div>
+                <p>
+                    РћС‚ РґРёРЅР°РјРёС‡РЅС‹С… СЃРїРѕСЂС‚-СЃРµРґР°РЅРѕРІ РґРѕ СЂРѕСЃРєРѕС€РЅС‹С… РІРЅРµРґРѕСЂРѕР¶РЅРёРєРѕРІ. РљР°Р¶РґС‹Р№ Р°РІС‚РѕРјРѕР±РёР»СЊ РїСЂРѕС…РѕРґРёС‚
+                    РєРѕРјРїР»РµРєСЃРЅСѓСЋ РїСЂРѕРІРµСЂРєСѓ, РїРѕРґРіРѕС‚РѕРІРєСѓ РєСѓР·РѕРІР° Рё РґРµС‚РµР№Р»РёРЅРі РїРµСЂРµРґ РїРѕРєР°Р·РѕРј РєР»РёРµРЅС‚Сѓ.
+                </p>
+            </div>
+        </section>
+
+        <section class="section brands" id="brands">
+            <div class="section-heading">
+                <span class="eyebrow">РњР°СЂРєРё Р°РІС‚РѕРјРѕР±РёР»РµР№</span>
+                <h2>BMW, Mercedes-Benz Рё Tesla</h2>
+                <p>
+                    РўСЂРё РЅР°РїСЂР°РІР»РµРЅРёСЏ, РєРѕС‚РѕСЂС‹Рµ С‡Р°С‰Рµ РІСЃРµРіРѕ РІС‹Р±РёСЂР°СЋС‚ РЅР°С€Рё РєР»РёРµРЅС‚С‹: РґРёРЅР°РјРёС‡РЅС‹Рµ BMW,
+                    СЃС‚Р°С‚СѓСЃРЅС‹Рµ Mercedes-Benz Рё СЃРѕРІСЂРµРјРµРЅРЅС‹Рµ СЌР»РµРєС‚СЂРѕРєР°СЂС‹ Tesla.
+                </p>
+            </div>
+
+            <div class="brands-grid">
+                <article class="brand-card brand-card-bmw">
+                    <div class="brand-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20M5%20F90.jpg?width=1600" alt="BMW M5 Competition, СЃРїРѕСЂС‚РёРІРЅС‹Р№ СЃРµРґР°РЅ" loading="lazy">
+                        <div class="brand-overlay">
+                            <span class="brand-kicker">BMW</span>
+                            <h3>РЎРїРѕСЂС‚ Рё С…Р°СЂР°РєС‚РµСЂ РЅР° РєР°Р¶РґС‹Р№ РґРµРЅСЊ</h3>
+                            <div class="brand-stats">
+                                <span>M-СЃРµСЂРёСЏ</span>
+                                <span>xDrive</span>
+                                <span>Business Sport</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brand-card-body">
+                        <p>
+                            BMW РІС‹Р±РёСЂР°СЋС‚ Р·Р° С‚РѕС‡РЅСѓСЋ СѓРїСЂР°РІР»СЏРµРјРѕСЃС‚СЊ, РјРѕС‰РЅС‹Рµ РјРѕС‚РѕСЂС‹ Рё СЏСЂРєРёР№ M-РґРёР·Р°Р№РЅ.
+                            РћСЃРѕР±РµРЅРЅРѕ РІРѕСЃС‚СЂРµР±РѕРІР°РЅС‹ M5, X7 Рё РґРёРЅР°РјРёС‡РЅС‹Рµ РјРѕРґРµР»Рё РґР»СЏ РіРѕСЂРѕРґР° Рё С‚СЂР°СЃСЃС‹.
+                        </p>
+                        <div class="brand-tags">
+                            <span>M5 Competition</span>
+                            <span>X7</span>
+                            <span>xDrive</span>
+                        </div>
+                        <a class="btn btn-card" href="#contacts">РџРѕРґРѕР±СЂР°С‚СЊ BMW</a>
+                    </div>
+                </article>
+
+                <article class="brand-card brand-card-mercedes">
+                    <div class="brand-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20S-Class%20%2835956446034%29.jpg?width=1600" alt="Mercedes-Benz S-Class, РїСЂРµРґСЃС‚Р°РІРёС‚РµР»СЊСЃРєРёР№ СЃРµРґР°РЅ" loading="lazy">
+                        <div class="brand-overlay">
+                            <span class="brand-kicker">Mercedes-Benz</span>
+                            <h3>РљРѕРјС„РѕСЂС‚ Р±РёР·РЅРµСЃ-РєР»Р°СЃСЃР° Рё СЃС‚Р°С‚СѓСЃ</h3>
+                            <div class="brand-stats">
+                                <span>S-Class</span>
+                                <span>4MATIC</span>
+                                <span>Executive</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brand-card-body">
+                        <p>
+                            Mercedes-Benz СЌС‚Рѕ РјСЏРіРєРёР№ С…РѕРґ, С‚РёС€РёРЅР° РІ СЃР°Р»РѕРЅРµ Рё РїСЂРµРјРёР°Р»СЊРЅР°СЏ РѕС‚РґРµР»РєР°.
+                            РРґРµР°Р»СЊРЅРѕ РґР»СЏ С‚РµС…, РєРѕРјСѓ РІР°Р¶РЅС‹ РєРѕРјС„РѕСЂС‚, С‚РµС…РЅРѕР»РѕРіРёРё Рё РїСЂРµРґСЃС‚Р°РІРёС‚РµР»СЊСЃРєРёР№ РѕР±СЂР°Р·.
+                        </p>
+                        <div class="brand-tags">
+                            <span>S-Class</span>
+                            <span>AMG Line</span>
+                            <span>4MATIC</span>
+                        </div>
+                        <a class="btn btn-card" href="#contacts">РџРѕРґРѕР±СЂР°С‚СЊ Mercedes</a>
+                    </div>
+                </article>
+
+                <article class="brand-card brand-card-tesla">
+                    <div class="brand-media">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Model%20Y.jpg?width=1600" alt="Tesla Model Y, СЌР»РµРєС‚СЂРёС‡РµСЃРєРёР№ РєСЂРѕСЃСЃРѕРІРµСЂ" loading="lazy">
+                        <div class="brand-overlay">
+                            <span class="brand-kicker">Tesla</span>
+                            <h3>Р­Р»РµРєС‚СЂРѕ-РґСЂР°Р№РІ Рё СЃРѕРІСЂРµРјРµРЅРЅС‹Р№ СЃС‚РёР»СЊ</h3>
+                            <div class="brand-stats">
+                                <span>Model Y</span>
+                                <span>Model 3</span>
+                                <span>EV</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brand-card-body">
+                        <p>
+                            Tesla РїРѕРґС…РѕРґРёС‚ С‚РµРј, РєС‚Рѕ С…РѕС‡РµС‚ РјРіРЅРѕРІРµРЅРЅС‹Р№ РѕС‚РєР»РёРє, С‚РёС…РёР№ С…РѕРґ Рё С†РёС„СЂРѕРІРѕР№ РёРЅС‚РµСЂСЊРµСЂ.
+                            РџРѕРјРѕР¶РµРј СЃ РїРѕРґР±РѕСЂРѕРј РјРѕРґРµР»Рё, РєРѕРјРїР»РµРєС‚Р°С†РёРё Рё РїРѕСЃС‚Р°РІРєРѕР№ РїРѕРґ Р·Р°РєР°Р·.
+                        </p>
+                        <div class="brand-tags">
+                            <span>Model Y</span>
+                            <span>Model 3</span>
+                            <span>РџРѕРґ Р·Р°РєР°Р·</span>
+                        </div>
+                        <a class="btn btn-card" href="#contacts">Р—Р°РїСЂРѕСЃРёС‚СЊ Tesla</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="catalog">
+            <div class="section-heading">
+                <span class="eyebrow">РљР°С‚Р°Р»РѕРі Р°РІС‚РѕРјРѕР±РёР»РµР№</span>
+                <h2>РђРєС‚СѓР°Р»СЊРЅС‹Рµ РїСЂРµРґР»РѕР¶РµРЅРёСЏ</h2>
+                <p>
+                    Р’ РєР°С‚Р°Р»РѕРіРµ СЃРѕР±СЂР°РЅС‹ Р°РІС‚РѕРјРѕР±РёР»Рё РїСЂРµРјРёР°Р»СЊРЅРѕРіРѕ СЃРµРіРјРµРЅС‚Р° СЃ СЂРµР°Р»СЊРЅС‹РјРё С…Р°СЂР°РєС‚РµСЂРёСЃС‚РёРєР°РјРё,
+                    РїСЂРѕРїРёСЃР°РЅРЅС‹РјРё С†РµРЅР°РјРё Рё РіРѕС‚РѕРІС‹РјРё РєР°СЂС‚РѕС‡РєР°РјРё РґР»СЏ РѕР±СЂР°С‰РµРЅРёСЏ РІ Р°РІС‚РѕСЃР°Р»РѕРЅ.
+                </p>
+            </div>
+
+            <div class="catalog-topline">
+                <p class="catalog-hint">РџСЂРѕРІРµРґРёС‚Рµ РєР°СЂС‚РѕС‡РєРё РёР»Рё РЅР°Р¶РјРёС‚Рµ РЅР° Р°РІС‚РѕРјРѕР±РёР»СЊ, С‡С‚РѕР±С‹ РѕС‚РєСЂС‹С‚СЊ РµРіРѕ РЅР° РІРµСЃСЊ СЌРєСЂР°РЅ.</p>
+                <div class="swiper-nav" aria-label="РќР°РІРёРіР°С†РёСЏ СЃР»Р°Р№РґРµСЂР° РєР°С‚Р°Р»РѕРіР°">
+                    <button class="swiper-button swiper-button-prev catalog-swiper-prev" type="button" aria-label="РџСЂРµРґС‹РґСѓС‰РёР№ Р°РІС‚РѕРјРѕР±РёР»СЊ"></button>
+                    <button class="swiper-button swiper-button-next catalog-swiper-next" type="button" aria-label="РЎР»РµРґСѓСЋС‰РёР№ Р°РІС‚РѕРјРѕР±РёР»СЊ"></button>
+                </div>
+            </div>
+
+            <div class="swiper catalog-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="bmw-m5" tabindex="0" aria-haspopup="dialog" aria-label="РћС‚РєСЂС‹С‚СЊ РїРѕРґСЂРѕР±РЅСѓСЋ РєР°СЂС‚РѕС‡РєСѓ BMW M5 Competition">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20M5%20F90.jpg?width=1400" alt="BMW M5 Competition" loading="lazy">
+                                <span class="car-badge">РЎРїРѕСЂС‚-СЃРµРґР°РЅ</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>BMW M5 Competition</h3>
+                                    <p class="car-price">$118,000</p>
+                                </div>
+                                <p class="car-description">
+                                    Р¤Р»Р°РіРјР°РЅСЃРєРёР№ СЃРµРґР°РЅ СЃ Р°РіСЂРµСЃСЃРёРІРЅРѕР№ РґРёРЅР°РјРёРєРѕР№, РїРѕР»РЅС‹Рј РїСЂРёРІРѕРґРѕРј xDrive Рё РїСЂРµРјРёР°Р»СЊРЅС‹Рј СЃР°Р»РѕРЅРѕРј.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Р“РѕРґ</span><strong>2023</strong></li>
+                                    <li><span>Р”РІРёРіР°С‚РµР»СЊ</span><strong>4.4 V8 Twin Turbo</strong></li>
+                                    <li><span>Р›РѕС€Р°РґРёРЅС‹Рµ СЃРёР»С‹</span><strong>625 Р».СЃ.</strong></li>
+                                    <li><span>РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡</span><strong>8-СЃС‚. Р°РІС‚РѕРјР°С‚</strong></li>
+                                    <li><span>РџСЂРѕР±РµРі</span><strong>12 400 РєРј</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">РЎРІСЏР·Р°С‚СЊСЃСЏ</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="mercedes-s" tabindex="0" aria-haspopup="dialog" aria-label="РћС‚РєСЂС‹С‚СЊ РїРѕРґСЂРѕР±РЅСѓСЋ РєР°СЂС‚РѕС‡РєСѓ Mercedes-Benz S-Class S 580">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20S-Class%20%2835956446034%29.jpg?width=1400" alt="Mercedes-Benz S-Class S 580 4MATIC" loading="lazy">
+                                <span class="car-badge">Р›СЋРєСЃ-СЃРµРґР°РЅ</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Mercedes-Benz S-Class S 580</h3>
+                                    <p class="car-price">$146,500</p>
+                                </div>
+                                <p class="car-description">
+                                    Р РѕСЃРєРѕС€РЅС‹Р№ СЃРµРґР°РЅ РїСЂРµРґСЃС‚Р°РІРёС‚РµР»СЊСЃРєРѕРіРѕ РєР»Р°СЃСЃР° СЃ Р±РµР·СѓРїСЂРµС‡РЅРѕР№ С€СѓРјРѕРёР·РѕР»СЏС†РёРµР№ Рё РЅРѕРІРµР№С€РёРјРё РѕРїС†РёСЏРјРё РєРѕРјС„РѕСЂС‚Р°.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Р“РѕРґ</span><strong>2024</strong></li>
+                                    <li><span>Р”РІРёРіР°С‚РµР»СЊ</span><strong>4.0 V8 Biturbo</strong></li>
+                                    <li><span>Р›РѕС€Р°РґРёРЅС‹Рµ СЃРёР»С‹</span><strong>503 Р».СЃ.</strong></li>
+                                    <li><span>РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡</span><strong>9G-Tronic</strong></li>
+                                    <li><span>РџСЂРѕР±РµРі</span><strong>7 800 РєРј</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">РЎРІСЏР·Р°С‚СЊСЃСЏ</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="audi-q8" tabindex="0" aria-haspopup="dialog" aria-label="РћС‚РєСЂС‹С‚СЊ РїРѕРґСЂРѕР±РЅСѓСЋ РєР°СЂС‚РѕС‡РєСѓ Audi Q8 e-tron 55 quattro">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20Q8%20e-tron%20IMG%201905.jpg?width=1400" alt="Audi Q8 e-tron 55 quattro" loading="lazy">
+                                <span class="car-badge">Р­Р»РµРєС‚СЂРѕ SUV</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Audi Q8 e-tron 55 quattro</h3>
+                                    <p class="car-price">$89,900</p>
+                                </div>
+                                <p class="car-description">
+                                    РџРѕР»РЅРѕСЃС‚СЊСЋ СЌР»РµРєС‚СЂРёС‡РµСЃРєРёР№ РєСЂРѕСЃСЃРѕРІРµСЂ СЃ С„РёСЂРјРµРЅРЅС‹Рј РєРѕРјС„РѕСЂС‚РѕРј Audi, РїРѕР»РЅС‹Рј РїСЂРёРІРѕРґРѕРј Рё РІС‹СЃРѕРєРёРј Р·Р°РїР°СЃРѕРј С…РѕРґР°.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Р“РѕРґ</span><strong>2024</strong></li>
+                                    <li><span>Р”РІРёРіР°С‚РµР»СЊ</span><strong>2 СЌР»РµРєС‚СЂРѕРјРѕС‚РѕСЂР°</strong></li>
+                                    <li><span>Р›РѕС€Р°РґРёРЅС‹Рµ СЃРёР»С‹</span><strong>408 Р».СЃ.</strong></li>
+                                    <li><span>РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡</span><strong>Р РµРґСѓРєС‚РѕСЂ 1-СЃС‚СѓРї.</strong></li>
+                                    <li><span>РџСЂРѕР±РµРі</span><strong>4 900 РєРј</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">РЎРІСЏР·Р°С‚СЊСЃСЏ</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="land-cruiser" tabindex="0" aria-haspopup="dialog" aria-label="РћС‚РєСЂС‹С‚СЊ РїРѕРґСЂРѕР±РЅСѓСЋ РєР°СЂС‚РѕС‡РєСѓ Toyota Land Cruiser 300 VX">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20Land%20Cruiser%20300%204x4%20VXR%202025.jpg?width=1400" alt="Toyota Land Cruiser 300 VX" loading="lazy">
+                                <span class="car-badge">РџСЂРµРјРёСѓРј SUV</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Toyota Land Cruiser 300 VX</h3>
+                                    <p class="car-price">$109,000</p>
+                                </div>
+                                <p class="car-description">
+                                    РќР°РґС‘Р¶РЅС‹Р№ РІРЅРµРґРѕСЂРѕР¶РЅРёРє СЃ РјРѕС‰РЅС‹Рј V6, РїСЂРѕСЃС‚РѕСЂРЅС‹Рј СЃР°Р»РѕРЅРѕРј Рё СѓРІРµСЂРµРЅРЅС‹Рј С…Р°СЂР°РєС‚РµСЂРѕРј РґР»СЏ РіРѕСЂРѕРґР° Рё С‚СЂР°СЃСЃС‹.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Р“РѕРґ</span><strong>2024</strong></li>
+                                    <li><span>Р”РІРёРіР°С‚РµР»СЊ</span><strong>3.5 V6 Twin Turbo</strong></li>
+                                    <li><span>Р›РѕС€Р°РґРёРЅС‹Рµ СЃРёР»С‹</span><strong>415 Р».СЃ.</strong></li>
+                                    <li><span>РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡</span><strong>10-СЃС‚. Р°РІС‚РѕРјР°С‚</strong></li>
+                                    <li><span>РџСЂРѕР±РµРі</span><strong>9 600 РєРј</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">РЎРІСЏР·Р°С‚СЊСЃСЏ</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="porsche-cayenne" tabindex="0" aria-haspopup="dialog" aria-label="РћС‚РєСЂС‹С‚СЊ РїРѕРґСЂРѕР±РЅСѓСЋ РєР°СЂС‚РѕС‡РєСѓ Porsche Cayenne Coupe">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Porsche%20Cayenne%20%282020%29%20%2852721103013%29.jpg?width=1400" alt="Porsche Cayenne Coupe" loading="lazy">
+                                <span class="car-badge">РљСѓРїРµ-РєСЂРѕСЃСЃРѕРІРµСЂ</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Porsche Cayenne Coupe</h3>
+                                    <p class="car-price">$102,400</p>
+                                </div>
+                                <p class="car-description">
+                                    РЎР±Р°Р»Р°РЅСЃРёСЂРѕРІР°РЅРЅС‹Р№ РєСЂРѕСЃСЃРѕРІРµСЂ Porsche РґР»СЏ С‚РµС…, РєС‚Рѕ С…РѕС‡РµС‚ Рё СЃРїРѕСЂС‚РёРІРЅСѓСЋ РґРёРЅР°РјРёРєСѓ, Рё РµР¶РµРґРЅРµРІРЅС‹Р№ РєРѕРјС„РѕСЂС‚.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Р“РѕРґ</span><strong>2023</strong></li>
+                                    <li><span>Р”РІРёРіР°С‚РµР»СЊ</span><strong>3.0 V6 Turbo</strong></li>
+                                    <li><span>Р›РѕС€Р°РґРёРЅС‹Рµ СЃРёР»С‹</span><strong>353 Р».СЃ.</strong></li>
+                                    <li><span>РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡</span><strong>8-СЃС‚. Tiptronic</strong></li>
+                                    <li><span>РџСЂРѕР±РµРі</span><strong>15 200 РєРј</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">РЎРІСЏР·Р°С‚СЊСЃСЏ</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="lexus-lx" tabindex="0" aria-haspopup="dialog" aria-label="РћС‚РєСЂС‹С‚СЊ РїРѕРґСЂРѕР±РЅСѓСЋ РєР°СЂС‚РѕС‡РєСѓ Lexus LX 600">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lexus%20LX%20600%20%282024%29%20%2853626699099%29.jpg?width=1400" alt="Lexus LX 600" loading="lazy">
+                                <span class="car-badge">Luxury SUV</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Lexus LX 600</h3>
+                                    <p class="car-price">$134,800</p>
+                                </div>
+                                <p class="car-description">
+                                    РљРѕРјС„РѕСЂС‚ Р±РёР·РЅРµСЃ-РєР»Р°СЃСЃР°, РІС‹СЃРѕС‡Р°Р№С€РёР№ СѓСЂРѕРІРµРЅСЊ РѕСЃРЅР°С‰РµРЅРёСЏ Рё РјРѕС‰РЅРѕСЃС‚СЊ, СЃРѕР·РґР°РЅРЅР°СЏ РґР»СЏ РґР°Р»СЊРЅРёС… РїРѕРµР·РґРѕРє.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Р“РѕРґ</span><strong>2024</strong></li>
+                                    <li><span>Р”РІРёРіР°С‚РµР»СЊ</span><strong>3.5 V6 Twin Turbo</strong></li>
+                                    <li><span>Р›РѕС€Р°РґРёРЅС‹Рµ СЃРёР»С‹</span><strong>409 Р».СЃ.</strong></li>
+                                    <li><span>РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡</span><strong>10-СЃС‚. Р°РІС‚РѕРјР°С‚</strong></li>
+                                    <li><span>РџСЂРѕР±РµРі</span><strong>6 300 РєРј</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">РЎРІСЏР·Р°С‚СЊСЃСЏ</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="bmw-x7" tabindex="0" aria-haspopup="dialog" aria-label="РћС‚РєСЂС‹С‚СЊ РїРѕРґСЂРѕР±РЅСѓСЋ РєР°СЂС‚РѕС‡РєСѓ BMW X7 xDrive40i">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20X7.jpg?width=1400" alt="BMW X7 xDrive40i" loading="lazy">
+                                <span class="car-badge">Р¤Р»Р°РіРјР°РЅ SUV</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>BMW X7 xDrive40i</h3>
+                                    <p class="car-price">$97,500</p>
+                                </div>
+                                <p class="car-description">
+                                    Р‘РѕР»СЊС€РѕР№ СЃРµРјРµР№РЅС‹Р№ РєСЂРѕСЃСЃРѕРІРµСЂ РїСЂРµРјРёСѓРј-РєР»Р°СЃСЃР° СЃ РїСЂРѕСЃС‚РѕСЂРЅС‹Рј С‚СЂС‘С…СЂСЏРґРЅС‹Рј СЃР°Р»РѕРЅРѕРј Рё СЌС„С„РµРєС‚РЅРѕР№ РїРѕРґР°С‡РµР№.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Р“РѕРґ</span><strong>2023</strong></li>
+                                    <li><span>Р”РІРёРіР°С‚РµР»СЊ</span><strong>3.0 I6 Turbo</strong></li>
+                                    <li><span>Р›РѕС€Р°РґРёРЅС‹Рµ СЃРёР»С‹</span><strong>381 Р».СЃ.</strong></li>
+                                    <li><span>РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡</span><strong>8-СЃС‚. Steptronic</strong></li>
+                                    <li><span>РџСЂРѕР±РµРі</span><strong>11 100 РєРј</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">РЎРІСЏР·Р°С‚СЊСЃСЏ</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="car-card" data-car-id="range-rover" tabindex="0" aria-haspopup="dialog" aria-label="РћС‚РєСЂС‹С‚СЊ РїРѕРґСЂРѕР±РЅСѓСЋ РєР°СЂС‚РѕС‡РєСѓ Range Rover Sport P400">
+                            <div class="car-media">
+                                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Range%20Rover%20Sport%20%282024%29%20%2853986825574%29.jpg?width=1400" alt="Range Rover Sport P400" loading="lazy">
+                                <span class="car-badge">Luxury Performance</span>
+                            </div>
+                            <div class="car-body">
+                                <div class="car-head">
+                                    <h3>Range Rover Sport P400</h3>
+                                    <p class="car-price">$128,900</p>
+                                </div>
+                                <p class="car-description">
+                                    Р­Р»РµРіР°РЅС‚РЅС‹Р№ РІРЅРµРґРѕСЂРѕР¶РЅРёРє СЃ РјРѕС‰РЅРѕР№ РјСЏРіРєРѕ-РіРёР±СЂРёРґРЅРѕР№ СЃРёСЃС‚РµРјРѕР№, С‚РѕС‡РЅРѕР№ СѓРїСЂР°РІР»СЏРµРјРѕСЃС‚СЊСЋ Рё СЃС‚Р°С‚СѓСЃРЅС‹Рј РѕР±Р»РёРєРѕРј.
+                                </p>
+                                <ul class="car-specs">
+                                    <li><span>Р“РѕРґ</span><strong>2024</strong></li>
+                                    <li><span>Р”РІРёРіР°С‚РµР»СЊ</span><strong>3.0 MHEV Turbo</strong></li>
+                                    <li><span>Р›РѕС€Р°РґРёРЅС‹Рµ СЃРёР»С‹</span><strong>400 Р».СЃ.</strong></li>
+                                    <li><span>РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡</span><strong>8-СЃС‚. Р°РІС‚РѕРјР°С‚</strong></li>
+                                    <li><span>РџСЂРѕР±РµРі</span><strong>5 700 РєРј</strong></li>
+                                </ul>
+                                <a class="btn btn-card" href="#contacts">РЎРІСЏР·Р°С‚СЊСЃСЏ</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="swiper-pagination catalog-swiper-pagination"></div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="about-copy">
+                <span class="eyebrow">Рћ РЅР°СЃ</span>
+                <h2>РџСЂРµРјРёР°Р»СЊРЅС‹Р№ РїРѕРґС…РѕРґ Рє РєР°Р¶РґРѕР№ СЃРґРµР»РєРµ</h2>
+                <p>
+                    Aurum Motors - Р°РІС‚РѕСЃР°Р»РѕРЅ РїСЂРµРјРёР°Р»СЊРЅС‹С… Р°РІС‚РѕРјРѕР±РёР»РµР№ СЃ Р°РєС†РµРЅС‚РѕРј РЅР° РїСЂРѕР·СЂР°С‡РЅРѕСЃС‚СЊ, СЌСЃС‚РµС‚РёРєСѓ Рё СЃРµСЂРІРёСЃ.
+                    РњС‹ РїСЂРµРґР»Р°РіР°РµРј Р°РІС‚РѕРјРѕР±РёР»Рё РІ РЅР°Р»РёС‡РёРё, РїРѕРјРѕРіР°РµРј СЃ РїРѕРґР±РѕСЂРѕРј, РѕС„РѕСЂРјР»СЏРµРј trade-in, РєСЂРµРґРёС‚РѕРІР°РЅРёРµ Рё
+                    СЃРѕРїСЂРѕРІРѕР¶РґР°РµРј РєР»РёРµРЅС‚Р° РѕС‚ РїРµСЂРІРѕРіРѕ Р·РІРѕРЅРєР° РґРѕ РїРµСЂРµРґР°С‡Рё РєР»СЋС‡РµР№.
+                </p>
+                <p>
+                    РќР°С€Р° Р·Р°РґР°С‡Р° - СЃРґРµР»Р°С‚СЊ РїРѕРєСѓРїРєСѓ Р°РІС‚РѕРјРѕР±РёР»СЏ СЃРїРѕРєРѕР№РЅРѕР№ Рё РїРѕРЅСЏС‚РЅРѕР№: Р±РµР· СЃРєСЂС‹С‚С‹С… СѓСЃР»РѕРІРёР№, Р±РµР· РїСѓСЃС‚С‹С…
+                    РѕР±РµС‰Р°РЅРёР№ Рё Р±РµР· РЅРµРѕР±С…РѕРґРёРјРѕСЃС‚Рё С‡С‚Рѕ-С‚Рѕ РґРѕРґСѓРјС‹РІР°С‚СЊ СЃР°РјРѕСЃС‚РѕСЏС‚РµР»СЊРЅРѕ.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <article class="feature-card">
+                    <h3>РџСЂРѕРІРµСЂРµРЅРЅС‹Рµ Р°РІС‚РѕРјРѕР±РёР»Рё</h3>
+                    <p>РљР°Р¶РґС‹Р№ Р°РІС‚РѕРјРѕР±РёР»СЊ РїСЂРѕС…РѕРґРёС‚ РґРёР°РіРЅРѕСЃС‚РёРєСѓ, РїСЂРµРґРїСЂРѕРґР°Р¶РЅСѓСЋ РїРѕРґРіРѕС‚РѕРІРєСѓ Рё РїСЂРѕРІРµСЂРєСѓ РёСЃС‚РѕСЂРёРё.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>РџРµСЂСЃРѕРЅР°Р»СЊРЅС‹Р№ РјРµРЅРµРґР¶РµСЂ</h3>
+                    <p>РЎРѕРїСЂРѕРІРѕР¶РґР°РµРј РєР»РёРµРЅС‚Р° РЅР° РІСЃРµС… СЌС‚Р°РїР°С…: РїРѕРґР±РѕСЂ, Р±СЂРѕРЅСЊ, РѕС„РѕСЂРјР»РµРЅРёРµ, РІС‹РґР°С‡Р° Рё РїРѕСЃС‚РїСЂРѕРґР°Р¶РЅС‹Р№ СЃРµСЂРІРёСЃ.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Р¤РёРЅР°РЅСЃРѕРІС‹Рµ СЂРµС€РµРЅРёСЏ</h3>
+                    <p>РџСЂРµРґР»Р°РіР°РµРј РІС‹РіРѕРґРЅС‹Рµ СѓСЃР»РѕРІРёСЏ РєСЂРµРґРёС‚РѕРІР°РЅРёСЏ, СЃС‚СЂР°С…РѕРІР°РЅРёСЏ Рё РїСЂРѕРіСЂР°РјРјСѓ РѕР±РјРµРЅР° РІР°С€РµРіРѕ Р°РІС‚РѕРјРѕР±РёР»СЏ.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Р“РѕС‚РѕРІРЅРѕСЃС‚СЊ Рє РѕС‚РєСЂС‹С‚РёСЋ</h3>
+                    <p>РљР°С‚Р°Р»РѕРі, С†РµРЅС‹, С„РѕС‚Рѕ, С…Р°СЂР°РєС‚РµСЂРёСЃС‚РёРєРё Рё РєРѕРЅС‚Р°РєС‚РЅС‹Рµ С‚РѕС‡РєРё СѓР¶Рµ Р·Р°РїРѕР»РЅРµРЅС‹ Рё РіРѕС‚РѕРІС‹ Рє СЂР°Р±РѕС‚Рµ.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact" id="contacts">
+            <div class="contact-panel">
+                <span class="eyebrow">РљРѕРЅС‚Р°РєС‚С‹</span>
+                <h2>РџСЂРёРµР·Р¶Р°Р№С‚Рµ РЅР° РїРµСЂСЃРѕРЅР°Р»СЊРЅС‹Р№ РїРѕРєР°Р·</h2>
+                <p>
+                    РџРѕРєР°Р¶РµРј Р°РІС‚РѕРјРѕР±РёР»Рё РІР¶РёРІСѓСЋ, РїРѕРґРіРѕС‚РѕРІРёРј РїРµСЂСЃРѕРЅР°Р»СЊРЅРѕРµ РїСЂРµРґР»РѕР¶РµРЅРёРµ Рё РѕС‚РІРµС‚РёРј РЅР° РІСЃРµ РІРѕРїСЂРѕСЃС‹ РїРѕ РїРѕРєСѓРїРєРµ,
+                    РѕР±РјРµРЅСѓ Рё С„РёРЅР°РЅСЃРёСЂРѕРІР°РЅРёСЋ.
+                </p>
+
+                <div class="contact-list">
+                    <a class="contact-item" href="tel:+996700123456">
+                        <span class="contact-label">РўРµР»РµС„РѕРЅ</span>
+                        <strong>+996 (700) 123-456</strong>
+                    </a>
+                    <a class="contact-item" href="mailto:sales@aurummotors.kg">
+                        <span class="contact-label">Email</span>
+                        <strong>sales@aurummotors.kg</strong>
+                    </a>
+                    <div class="contact-item">
+                        <span class="contact-label">РђРґСЂРµСЃ</span>
+                        <strong>Рі. Р‘РёС€РєРµРє, РїСЂ. Р§СѓР№, 185</strong>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Р РµР¶РёРј СЂР°Р±РѕС‚С‹</span>
+                        <strong>РџРЅ-Р’СЃ: 09:00 - 21:00</strong>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+                <h3>РћСЃС‚Р°РІРёС‚СЊ Р·Р°СЏРІРєСѓ</h3>
+                <div class="form-row">
+                    <label>
+                        РРјСЏ
+                        <input type="text" name="name" placeholder="Р’Р°С€Рµ РёРјСЏ">
+                    </label>
+                    <label>
+                        РўРµР»РµС„РѕРЅ
+                        <input type="tel" name="phone" placeholder="+996 (___) ___-___">
+                    </label>
+                </div>
+                <div class="form-row">
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="you@example.com">
+                    </label>
+                    <label>
+                        РРЅС‚РµСЂРµСЃСѓСЋС‰Р°СЏ РјРѕРґРµР»СЊ
+                        <select name="model">
+                            <option>BMW M5 Competition</option>
+                            <option>Mercedes-Benz S-Class S 580</option>
+                            <option>Audi Q8 e-tron 55 quattro</option>
+                            <option>Toyota Land Cruiser 300 VX</option>
+                            <option>Porsche Cayenne Coupe</option>
+                            <option>Lexus LX 600</option>
+                            <option>BMW X7 xDrive40i</option>
+                            <option>Range Rover Sport P400</option>
+                        </select>
+                    </label>
+                </div>
+                <label>
+                    РЎРѕРѕР±С‰РµРЅРёРµ
+                    <textarea name="message" placeholder="РќР°РїРёС€РёС‚Рµ, РєР°РєРѕР№ Р°РІС‚РѕРјРѕР±РёР»СЊ РІР°СЃ Р·Р°РёРЅС‚РµСЂРµСЃРѕРІР°Р» Рё РєРѕРіРґР° РІР°Рј СѓРґРѕР±РЅРѕ РїСЂРёРµС…Р°С‚СЊ."></textarea>
+                </label>
+                <button class="btn btn-primary form-submit" type="submit">РћС‚РїСЂР°РІРёС‚СЊ Р·Р°СЏРІРєСѓ</button>
+            </form>
+        </section>
+    </main>
+
+    <div class="car-modal" id="car-modal" aria-hidden="true">
+        <div class="car-modal-backdrop" data-close-modal></div>
+        <div class="car-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="car-modal-title">
+            <button class="car-modal-close" type="button" aria-label="Р—Р°РєСЂС‹С‚СЊ РѕРєРЅРѕ" data-close-modal>&times;</button>
+
+            <div class="car-modal-grid">
+                <div class="car-modal-media">
+                    <div class="swiper car-modal-gallery">
+                        <div class="swiper-wrapper" id="car-modal-gallery-wrapper"></div>
+                        <div class="car-modal-gallery-controls">
+                            <div class="swiper-nav" aria-label="РќР°РІРёРіР°С†РёСЏ РіР°Р»РµСЂРµРё Р°РІС‚РѕРјРѕР±РёР»СЏ">
+                                <button class="swiper-button swiper-button-prev car-modal-prev" type="button" aria-label="РџСЂРµРґС‹РґСѓС‰Р°СЏ С„РѕС‚РѕРіСЂР°С„РёСЏ"></button>
+                                <button class="swiper-button swiper-button-next car-modal-next" type="button" aria-label="РЎР»РµРґСѓСЋС‰Р°СЏ С„РѕС‚РѕРіСЂР°С„РёСЏ"></button>
+                            </div>
+                            <div class="swiper-pagination car-modal-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-modal-info">
+                    <span class="eyebrow car-modal-badge" id="car-modal-badge">РђРІС‚РѕРјРѕР±РёР»СЊ</span>
+                    <p class="car-modal-status" id="car-modal-status">Р’ РЅР°Р»РёС‡РёРё</p>
+                    <h2 id="car-modal-title">РќР°Р·РІР°РЅРёРµ Р°РІС‚РѕРјРѕР±РёР»СЏ</h2>
+                    <p class="car-modal-price" id="car-modal-price">$0</p>
+                    <p class="car-modal-lead" id="car-modal-lead"></p>
+
+                    <div class="car-modal-spec-grid" id="car-modal-specs"></div>
+
+                    <div class="car-modal-block">
+                        <h3>РћРїРёСЃР°РЅРёРµ</h3>
+                        <p class="car-modal-description" id="car-modal-description"></p>
+                    </div>
+
+                    <div class="car-modal-block">
+                        <h3>РџРѕРґСЂРѕР±РЅС‹Рµ С…Р°СЂР°РєС‚РµСЂРёСЃС‚РёРєРё</h3>
+                        <ul class="car-modal-list" id="car-modal-details"></ul>
+                    </div>
+
+                    <div class="car-modal-block">
+                        <h3>РџСЂРµРёРјСѓС‰РµСЃС‚РІР°</h3>
+                        <ul class="car-modal-list" id="car-modal-features"></ul>
+                    </div>
+
+                    <div class="car-modal-actions">
+                        <a class="btn btn-primary" href="#contacts" data-close-modal>Р—Р°РїРёСЃР°С‚СЊСЃСЏ РЅР° РїРѕРєР°Р·</a>
+                        <a class="btn btn-secondary" href="#contacts" data-close-modal>РЎРІСЏР·Р°С‚СЊСЃСЏ СЃ РјРµРЅРµРґР¶РµСЂРѕРј</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <a class="brand footer-brand" href="#home">
+                    <span class="brand-mark"></span>
+                    <span>Aurum Motors</span>
+                </a>
+                <p class="footer-text">
+                    РџСЂРµРјРёР°Р»СЊРЅС‹Рµ Р°РІС‚РѕРјРѕР±РёР»Рё СЃ Р±РµР·СѓРїСЂРµС‡РЅС‹Рј СЃРµСЂРІРёСЃРѕРј, РіРѕС‚РѕРІС‹Рј РєР°С‚Р°Р»РѕРіРѕРј Рё РІРЅРёРјР°РЅРёРµРј Рє РєР°Р¶РґРѕР№ РґРµС‚Р°Р»Рё.
+                </p>
+            </div>
+
+            <div>
+                <h3>РЎСЃС‹Р»РєРё</h3>
+                <div class="footer-links">
+                    <a href="#home">Р“Р»Р°РІРЅР°СЏ</a>
+                    <a href="#catalog">РљР°С‚Р°Р»РѕРі</a>
+                    <a href="#about">Рћ РЅР°СЃ</a>
+                    <a href="#contacts">РљРѕРЅС‚Р°РєС‚С‹</a>
+                </div>
+            </div>
+
+            <div>
+                <h3>РљРѕРЅС‚Р°РєС‚С‹</h3>
+                <div class="footer-links">
+                    <a href="tel:+996700123456">+996 (700) 123-456</a>
+                    <a href="mailto:sales@aurummotors.kg">sales@aurummotors.kg</a>
+                    <span>Рі. Р‘РёС€РєРµРє, РїСЂ. Р§СѓР№, 185</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aurum Motors. Р’СЃРµ РїСЂР°РІР° Р·Р°С‰РёС‰РµРЅС‹.</p>
+            <p class="footer-note">Р¤РѕС‚Рѕ Р°РІС‚РѕРјРѕР±РёР»РµР№ РїРѕРґРєР»СЋС‡РµРЅС‹ РїРѕ URL РёР· РѕС‚РєСЂС‹С‚С‹С… РёСЃС‚РѕС‡РЅРёРєРѕРІ Wikimedia Commons.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        const heroShowcase = document.querySelector('.hero-showcase');
+        const catalogShowcase = document.querySelector('.catalog-swiper');
+        const carCards = document.querySelectorAll('.car-card[data-car-id]');
+        const carModal = document.getElementById('car-modal');
+        const carModalClose = carModal ? carModal.querySelector('.car-modal-close') : null;
+        const modalGalleryWrapper = document.getElementById('car-modal-gallery-wrapper');
+        const modalBadge = document.getElementById('car-modal-badge');
+        const modalStatus = document.getElementById('car-modal-status');
+        const modalTitle = document.getElementById('car-modal-title');
+        const modalPrice = document.getElementById('car-modal-price');
+        const modalLead = document.getElementById('car-modal-lead');
+        const modalSpecs = document.getElementById('car-modal-specs');
+        const modalDescription = document.getElementById('car-modal-description');
+        const modalDetails = document.getElementById('car-modal-details');
+        const modalFeatures = document.getElementById('car-modal-features');
+
+        const mediaUrl = (fileName, width = 1800) =>
+            `https://commons.wikimedia.org/wiki/Special:FilePath/${fileName}?width=${width}`;
+
+        const carCatalog = {
+            'bmw-m5': {
+                badge: 'РЎРїРѕСЂС‚-СЃРµРґР°РЅ',
+                status: 'Р’ РЅР°Р»РёС‡РёРё | Р’С‹РґР°С‡Р° Р·Р° 1 РґРµРЅСЊ',
+                title: 'BMW M5 Competition',
+                price: '$118,000',
+                lead: 'Р”СЂР°Р№РІРµСЂСЃРєРёР№ Р±РёР·РЅРµСЃ-СЃРµРґР°РЅ СЃ С…Р°СЂР°РєС‚РµСЂРѕРј СЃСѓРїРµСЂРєР°СЂР° Рё РїРѕРІСЃРµРґРЅРµРІРЅС‹Рј РєРѕРјС„РѕСЂС‚РѕРј РїСЂРµРјРёСѓРј-РєР»Р°СЃСЃР°.',
+                description: 'BMW M5 Competition РїРѕРґРѕР№РґС‘С‚ С‚РµРј, РєС‚Рѕ С…РѕС‡РµС‚ РїРѕР»СѓС‡РёС‚СЊ РјР°РєСЃРёРјР°Р»СЊРЅСѓСЋ РґРёРЅР°РјРёРєСѓ Р±РµР· РєРѕРјРїСЂРѕРјРёСЃСЃРѕРІ РїРѕ РєРѕРјС„РѕСЂС‚Сѓ. РђРґР°РїС‚РёРІРЅР°СЏ РїРѕРґРІРµСЃРєР°, РёРЅС‚РµР»Р»РµРєС‚СѓР°Р»СЊРЅС‹Р№ РїРѕР»РЅС‹Р№ РїСЂРёРІРѕРґ M xDrive Рё РјРѕС‰РЅС‹Р№ V8 РґРµР»Р°СЋС‚ СЌС‚Сѓ РјРѕРґРµР»СЊ РѕРґРёРЅР°РєРѕРІРѕ СѓР±РµРґРёС‚РµР»СЊРЅРѕР№ Рё РІ РіРѕСЂРѕРґРµ, Рё РЅР° СЃРєРѕСЂРѕСЃС‚РЅРѕР№ С‚СЂР°СЃСЃРµ.',
+                specs: [
+                    ['Р“РѕРґ', '2023'],
+                    ['Р”РІРёРіР°С‚РµР»СЊ', '4.4 V8 Twin Turbo'],
+                    ['РњРѕС‰РЅРѕСЃС‚СЊ', '625 Р».СЃ.'],
+                    ['РџСЂРѕР±РµРі', '12 400 РєРј'],
+                    ['0-100 РєРј/С‡', '3.3 СЃРµРє'],
+                    ['РџСЂРёРІРѕРґ', 'РџРѕР»РЅС‹Р№ xDrive']
+                ],
+                details: [
+                    'РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡: 8-СЃС‚СѓРїРµРЅС‡Р°С‚С‹Р№ Р°РІС‚РѕРјР°С‚ M Steptronic',
+                    'Р РµР¶РёРјС‹ РґРІРёР¶РµРЅРёСЏ СЃ РёРЅРґРёРІРёРґСѓР°Р»СЊРЅРѕР№ РЅР°СЃС‚СЂРѕР№РєРѕР№ РјРѕС‚РѕСЂР°, СЂСѓР»РµРІРѕРіРѕ СѓРїСЂР°РІР»РµРЅРёСЏ Рё РїРѕРґРІРµСЃРєРё',
+                    'РљР°СЂР±РѕРЅРѕРІС‹Рµ РґРµРєРѕСЂР°С‚РёРІРЅС‹Рµ РІСЃС‚Р°РІРєРё Рё СЃРїРѕСЂС‚РёРІРЅС‹Рµ СЃРёРґРµРЅСЊСЏ Merino',
+                    'РђРґР°РїС‚РёРІРЅС‹Р№ РєСЂСѓРёР·-РєРѕРЅС‚СЂРѕР»СЊ Рё Р°СЃСЃРёСЃС‚РµРЅС‚С‹ СѓРґРµСЂР¶Р°РЅРёСЏ РІ РїРѕР»РѕСЃРµ',
+                    'РџР°РЅРѕСЂР°РјРЅР°СЏ СЃРёСЃС‚РµРјР° РєР°РјРµСЂ Рё РїСЂРµРјРёР°Р»СЊРЅР°СЏ Р°РєСѓСЃС‚РёРєР°'
+                ],
+                features: [
+                    'РРґРµР°Р»СЊРЅС‹Р№ РІС‹Р±РѕСЂ РґР»СЏ С‚РµС…, РєС‚Рѕ С…РѕС‡РµС‚ РјР°РєСЃРёРјР°Р»СЊРЅСѓСЋ РјРѕС‰РЅРѕСЃС‚СЊ Рё РїСЂРµРґСЃС‚Р°РІРёС‚РµР»СЊСЃРєРёР№ СЃРёР»СѓСЌС‚',
+                    'РўРѕС‡РЅС‹Р№ СЂСѓР»СЊ Рё Р°РєС‚РёРІРЅС‹Р№ Р·Р°РґРЅРёР№ РґРёС„С„РµСЂРµРЅС†РёР°Р» РґР°СЂСЏС‚ СЏСЂРєРёРµ СЌРјРѕС†РёРё Р·Р° СЂСѓР»С‘Рј',
+                    'РЎР°Р»РѕРЅ СЃРѕС‡РµС‚Р°РµС‚ РґРµР»РѕРІРѕР№ СЃС‚РёР»СЊ, СЃРѕРІСЂРµРјРµРЅРЅСѓСЋ РјСѓР»СЊС‚РёРјРµРґРёР° Рё РІС‹СЃРѕРєРёР№ СѓСЂРѕРІРµРЅСЊ РѕС‚РґРµР»РєРё'
+                ],
+                photos: [
+                    { src: mediaUrl('BMW%20M5%20F90.jpg'), alt: 'BMW M5 Competition, РІРёРґ СЃРїРµСЂРµРґРё' },
+                    { src: mediaUrl('BMW%20M5%20Competition.jpg'), alt: 'BMW M5 Competition, Р±РѕРєРѕРІРѕР№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('BMW%20M5%20Competition%20%28F90%2C%202019%29%20%2852454487203%29.jpg'), alt: 'BMW M5 Competition, РІС‹СЃС‚Р°РІРѕС‡РЅС‹Р№ СЂР°РєСѓСЂСЃ' }
+                ]
+            },
+            'mercedes-s': {
+                badge: 'Р›СЋРєСЃ-СЃРµРґР°РЅ',
+                status: 'Р¤Р»Р°РіРјР°РЅ СЃР°Р»РѕРЅР°',
+                title: 'Mercedes-Benz S-Class S 580',
+                price: '$146,500',
+                lead: 'РџСЂРµРґСЃС‚Р°РІРёС‚РµР»СЊСЃРєРёР№ СЃРµРґР°РЅ, СЃРѕР·РґР°РЅРЅС‹Р№ РґР»СЏ Р±РµР·СѓРїСЂРµС‡РЅРѕРіРѕ РєРѕРјС„РѕСЂС‚Р°, СЃС‚Р°С‚СѓСЃР° Рё СЃР°РјС‹С… РїРµСЂРµРґРѕРІС‹С… С‚РµС…РЅРѕР»РѕРіРёР№.',
+                description: 'S-Class S 580 РґРµР»Р°РµС‚ Р°РєС†РµРЅС‚ РЅР° РїР»Р°РІРЅРѕСЃС‚СЊ С…РѕРґР°, С€СѓРјРѕРёР·РѕР»СЏС†РёСЋ Рё Р±РѕРіР°С‚РѕРµ РѕСЃРЅР°С‰РµРЅРёРµ. Р­С‚Р° РјРѕРґРµР»СЊ РѕСЂРёРµРЅС‚РёСЂРѕРІР°РЅР° РЅР° РєР»РёРµРЅС‚РѕРІ, РєРѕС‚РѕСЂС‹Рј РІР°Р¶РЅРѕ РїРѕР»СѓС‡РёС‚СЊ РјР°РєСЃРёРјСѓРј РєРѕРјС„РѕСЂС‚Р° РЅР° Р·Р°РґРЅРµРј Рё РїРµСЂРµРґРЅРµРј СЂСЏРґСѓ, Р° С‚Р°РєР¶Рµ СЃРѕРІСЂРµРјРµРЅРЅСѓСЋ С†РёС„СЂРѕРІСѓСЋ Р°СЂС…РёС‚РµРєС‚СѓСЂСѓ СЃР°Р»РѕРЅР°.',
+                specs: [
+                    ['Р“РѕРґ', '2024'],
+                    ['Р”РІРёРіР°С‚РµР»СЊ', '4.0 V8 Biturbo'],
+                    ['РњРѕС‰РЅРѕСЃС‚СЊ', '503 Р».СЃ.'],
+                    ['РџСЂРѕР±РµРі', '7 800 РєРј'],
+                    ['0-100 РєРј/С‡', '4.4 СЃРµРє'],
+                    ['РџСЂРёРІРѕРґ', '4MATIC']
+                ],
+                details: [
+                    'РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡: 9G-Tronic',
+                    'РђРґР°РїС‚РёРІРЅР°СЏ РїРЅРµРІРјР°С‚РёС‡РµСЃРєР°СЏ РїРѕРґРІРµСЃРєР° СЃ СЂРµР¶РёРјР°РјРё РїРѕРІС‹С€РµРЅРЅРѕРіРѕ РєРѕРјС„РѕСЂС‚Р°',
+                    'РџР°РєРµС‚ Executive СЃ СЂР°СЃС€РёСЂРµРЅРЅРѕР№ РѕС‚РґРµР»РєРѕР№ Р·Р°РґРЅРµРіРѕ СЂСЏРґР°',
+                    'РЎРёСЃС‚РµРјР° MBUX, РїСЂРѕРµРєС†РёРѕРЅРЅС‹Р№ РґРёСЃРїР»РµР№ Рё С†РёС„СЂРѕРІР°СЏ РїСЂРёР±РѕСЂРЅР°СЏ РїР°РЅРµР»СЊ',
+                    'РњР°СЃСЃР°Р¶, РІРµРЅС‚РёР»СЏС†РёСЏ СЃРёРґРµРЅРёР№ Рё РїСЂРµРјРёР°Р»СЊРЅР°СЏ Р°РєСѓСЃС‚РёРєР° Burmester'
+                ],
+                features: [
+                    'РРґРµР°Р»РµРЅ РґР»СЏ РґРµР»РѕРІС‹С… РїРѕРµР·РґРѕРє, С‚СЂР°РЅСЃС„РµСЂРѕРІ Рё СЃС‚Р°С‚СѓСЃР° РїРµСЂРІРѕРіРѕ Р°РІС‚РѕРјРѕР±РёР»СЏ',
+                    'Р’С‹СЃРѕРєРёР№ СѓСЂРѕРІРµРЅСЊ С€СѓРјРѕРёР·РѕР»СЏС†РёРё Рё РїР»Р°РІРЅРѕСЃС‚Рё С…РѕРґР° РґР°Р¶Рµ РЅР° РїР»РѕС…РѕРј РїРѕРєСЂС‹С‚РёРё',
+                    'РџРµСЂРµРґРѕРІС‹Рµ Р°СЃСЃРёСЃС‚РµРЅС‚С‹ Р±РµР·РѕРїР°СЃРЅРѕСЃС‚Рё Рё РїСЂРµСЃС‚РёР¶РЅС‹Р№ РІРЅРµС€РЅРёР№ РІРёРґ'
+                ],
+                photos: [
+                    { src: mediaUrl('Mercedes-Benz%20S-Class%20%2854117378027%29.jpg'), alt: 'Mercedes-Benz S-Class, Р°РєС‚СѓР°Р»СЊРЅС‹Р№ РєСѓР·РѕРІ' },
+                    { src: mediaUrl('Mercedes-Benz%20S-Class%20%2835956446034%29.jpg'), alt: 'Mercedes-Benz S-Class, С„СЂРѕРЅС‚Р°Р»СЊРЅС‹Р№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('Mercedes%20Benz%20S-class.%20%2823580546990%29.jpg'), alt: 'Mercedes-Benz S-Class, РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅС‹Р№ СЂР°РєСѓСЂСЃ' }
+                ]
+            },
+            'audi-q8': {
+                badge: 'Р­Р»РµРєС‚СЂРѕ SUV',
+                status: 'Р­Р»РµРєС‚СЂРѕРјРѕР±РёР»СЊ СЃ РїСЂРѕР±РµРіРѕРј 4 900 РєРј',
+                title: 'Audi Q8 e-tron 55 quattro',
+                price: '$89,900',
+                lead: 'РўРµС…РЅРѕР»РѕРіРёС‡РЅС‹Р№ СЌР»РµРєС‚СЂРёС‡РµСЃРєРёР№ РєСЂРѕСЃСЃРѕРІРµСЂ СЃ С‚РёС…РёРј С…РѕРґРѕРј, РїСЂРµРјРёР°Р»СЊРЅРѕР№ РѕС‚РґРµР»РєРѕР№ Рё СѓРІРµСЂРµРЅРЅС‹Рј РїРѕР»РЅС‹Рј РїСЂРёРІРѕРґРѕРј.',
+                description: 'Audi Q8 e-tron 55 quattro РїРѕРґРѕР№РґС‘С‚ С‚РµРј, РєС‚Рѕ С…РѕС‡РµС‚ РїРµСЂРµСЃРµСЃС‚СЊ РЅР° СЌР»РµРєС‚СЂРѕРјРѕР±РёР»СЊ Р±РµР· РїРѕС‚РµСЂРё РєРѕРјС„РѕСЂС‚Р° Рё СЃС‚Р°С‚СѓСЃР°. РђРІС‚РѕРјРѕР±РёР»СЊ РѕР±РµСЃРїРµС‡РёРІР°РµС‚ РјРіРЅРѕРІРµРЅРЅС‹Р№ РѕС‚РєР»РёРє, СѓРІРµСЂРµРЅРЅСѓСЋ С‚СЏРіСѓ Рё РІС‹СЃРѕРєРёР№ СѓСЂРѕРІРµРЅСЊ С€СѓРјРѕРёР·РѕР»СЏС†РёРё РґР°Р¶Рµ РЅР° РІС‹СЃРѕРєРѕР№ СЃРєРѕСЂРѕСЃС‚Рё.',
+                specs: [
+                    ['Р“РѕРґ', '2024'],
+                    ['Р”РІРёРіР°С‚РµР»СЊ', '2 СЌР»РµРєС‚СЂРѕРјРѕС‚РѕСЂР°'],
+                    ['РњРѕС‰РЅРѕСЃС‚СЊ', '408 Р».СЃ.'],
+                    ['РџСЂРѕР±РµРі', '4 900 РєРј'],
+                    ['Р—Р°РїР°СЃ С…РѕРґР°', 'РґРѕ 500 РєРј'],
+                    ['РџСЂРёРІРѕРґ', 'quattro']
+                ],
+                details: [
+                    'РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡: РѕРґРЅРѕСЃС‚СѓРїРµРЅС‡Р°С‚С‹Р№ СЂРµРґСѓРєС‚РѕСЂ',
+                    'РџРѕРґРґРµСЂР¶РєР° Р±С‹СЃС‚СЂРѕР№ Р·Р°СЂСЏРґРєРё РїРѕСЃС‚РѕСЏРЅРЅС‹Рј С‚РѕРєРѕРј',
+                    'РџР°РЅРѕСЂР°РјРЅР°СЏ РєР°РјРµСЂР°, Р°РґР°РїС‚РёРІРЅС‹Р№ РєСЂСѓРёР·-РєРѕРЅС‚СЂРѕР»СЊ Рё РјР°С‚СЂРёС‡РЅР°СЏ РѕРїС‚РёРєР°',
+                    'Р’РёСЂС‚СѓР°Р»СЊРЅР°СЏ РїСЂРёР±РѕСЂРЅР°СЏ РїР°РЅРµР»СЊ Audi Virtual Cockpit',
+                    'РџСЂРµРјРёР°Р»СЊРЅР°СЏ С€СѓРјРѕРёР·РѕР»СЏС†РёСЏ Рё РїСЂРѕСЃС‚РѕСЂРЅС‹Р№ СЃР°Р»РѕРЅ СЃ СЃРѕРІСЂРµРјРµРЅРЅС‹Рј РёРЅС‚РµСЂС„РµР№СЃРѕРј'
+                ],
+                features: [
+                    'Р­РєРѕРЅРѕРјРёС‡РЅС‹Р№ РіРѕСЂРѕРґСЃРєРѕР№ Рё С‚СЂР°СЃСЃРѕРІС‹Р№ С„РѕСЂРјР°С‚ Р±РµР· РєРѕРјРїСЂРѕРјРёСЃСЃРѕРІ РїРѕ СѓСЂРѕРІРЅСЋ РѕС‚РґРµР»РєРё',
+                    'РњРіРЅРѕРІРµРЅРЅС‹Р№ СЌР»РµРєС‚СЂРёС‡РµСЃРєРёР№ РѕС‚РєР»РёРє Рё РїР»Р°РІРЅР°СЏ С‚СЏРіР° РЅР° Р»СЋР±С‹С… СЃРєРѕСЂРѕСЃС‚СЏС…',
+                    'РћРґРёРЅ РёР· СЃР°РјС‹С… РєРѕРјС„РѕСЂС‚РЅС‹С… СЌР»РµРєС‚СЂРёС‡РµСЃРєРёС… SUV РІ СЃРІРѕС‘Рј РєР»Р°СЃСЃРµ'
+                ],
+                photos: [
+                    { src: mediaUrl('Audi%20Q8%20e-tron%20IMG%201905.jpg'), alt: 'Audi Q8 e-tron, Р±РѕРєРѕРІРѕР№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('2024%20Audi%20Q8%20e-tron%2055%20quattro,%2006-08-2024.jpg'), alt: 'Audi Q8 e-tron, РІРёРґ СЃРїРµСЂРµРґРё' },
+                    { src: mediaUrl('Audi%20Q8%20e-tron%20IAA%202023%201X7A0616.jpg'), alt: 'Audi Q8 e-tron, РІС‹СЃС‚Р°РІРѕС‡РЅС‹Р№ СЂР°РєСѓСЂСЃ' }
+                ]
+            },
+            'land-cruiser': {
+                badge: 'РџСЂРµРјРёСѓРј SUV',
+                status: 'Р“РѕС‚РѕРІ Рє РїРѕРєР°Р·Сѓ СЃРµРіРѕРґРЅСЏ',
+                title: 'Toyota Land Cruiser 300 VX',
+                price: '$109,000',
+                lead: 'Р›РµРіРµРЅРґР°СЂРЅС‹Р№ РІРЅРµРґРѕСЂРѕР¶РЅРёРє СЃ РїСЂРµРјРёР°Р»СЊРЅС‹Рј СЃР°Р»РѕРЅРѕРј, РІС‹СЃРѕРєРѕР№ РЅР°РґС‘Р¶РЅРѕСЃС‚СЊСЋ Рё Р·Р°РїР°СЃРѕРј С‚СЏРіРё РґР»СЏ Р»СЋР±С‹С… Р·Р°РґР°С‡.',
+                description: 'Land Cruiser 300 VX РѕСЃС‚Р°С‘С‚СЃСЏ РѕРґРЅРёРј РёР· СЃР°РјС‹С… СѓРЅРёРІРµСЂСЃР°Р»СЊРЅС‹С… Р°РІС‚РѕРјРѕР±РёР»РµР№ РІ СЃРµРіРјРµРЅС‚Рµ. РћРЅ РєРѕРјС„РѕСЂС‚РµРЅ РІ РіРѕСЂРѕРґРµ, РІРЅСѓС€РёС‚РµР»РµРЅ РЅР° С‚СЂР°СЃСЃРµ Рё РѕСЃС‚Р°С‘С‚СЃСЏ СЌС‚Р°Р»РѕРЅРѕРј СѓРІРµСЂРµРЅРЅРѕСЃС‚Рё РЅР° СЃР»РѕР¶РЅРѕРј РїРѕРєСЂС‹С‚РёРё Р±Р»Р°РіРѕРґР°СЂСЏ РїСЂРѕС‡РЅРѕР№ РєРѕРЅСЃС‚СЂСѓРєС†РёРё Рё РјРѕС‰РЅРѕРјСѓ Р±РёС‚СѓСЂР±Рѕ V6.',
+                specs: [
+                    ['Р“РѕРґ', '2024'],
+                    ['Р”РІРёРіР°С‚РµР»СЊ', '3.5 V6 Twin Turbo'],
+                    ['РњРѕС‰РЅРѕСЃС‚СЊ', '415 Р».СЃ.'],
+                    ['РџСЂРѕР±РµРі', '9 600 РєРј'],
+                    ['РљР»РёСЂРµРЅСЃ', '230 РјРј'],
+                    ['РџСЂРёРІРѕРґ', 'РџРѕСЃС‚РѕСЏРЅРЅС‹Р№ РїРѕР»РЅС‹Р№']
+                ],
+                details: [
+                    'РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡: 10-СЃС‚СѓРїРµРЅС‡Р°С‚С‹Р№ Р°РІС‚РѕРјР°С‚',
+                    'РџСЂРµРјРёР°Р»СЊРЅР°СЏ РѕС‚РґРµР»РєР° СЃР°Р»РѕРЅР°, РІРµРЅС‚РёР»СЏС†РёСЏ СЃРёРґРµРЅРёР№ Рё РјРЅРѕРіРѕР·РѕРЅРЅС‹Р№ РєР»РёРјР°С‚-РєРѕРЅС‚СЂРѕР»СЊ',
+                    'РЎРёСЃС‚РµРјР° РєСЂСѓРіРѕРІРѕРіРѕ РѕР±Р·РѕСЂР°, РєРѕРЅС‚СЂРѕР»СЊ СЃРїСѓСЃРєР° Рё РІРЅРµРґРѕСЂРѕР¶РЅС‹Рµ СЂРµР¶РёРјС‹',
+                    'Р‘РѕР»СЊС€РѕР№ Р±Р°РіР°Р¶РЅРёРє Рё СѓРґРѕР±РЅС‹Р№ РІС‚РѕСЂРѕР№ СЂСЏРґ РґР»СЏ РґР°Р»СЊРЅРёС… РїРѕРµР·РґРѕРє',
+                    'РџСЂРѕС‡РЅР°СЏ СЂР°РјР° Рё РІС‹СЃРѕРєРёР№ Р·Р°РїР°СЃ РЅР°РґС‘Р¶РЅРѕСЃС‚Рё РґР»СЏ СЃР»РѕР¶РЅС‹С… СѓСЃР»РѕРІРёР№ СЌРєСЃРїР»СѓР°С‚Р°С†РёРё'
+                ],
+                features: [
+                    'РџРѕРґС…РѕРґРёС‚ Рё РґР»СЏ СЃРµРјСЊРё, Рё РґР»СЏ Р±РёР·РЅРµСЃР°, Рё РґР»СЏ РїСѓС‚РµС€РµСЃС‚РІРёР№ РІРЅРµ Р°СЃС„Р°Р»СЊС‚Р°',
+                    'РћРґРёРЅ РёР· СЃР°РјС‹С… Р»РёРєРІРёРґРЅС‹С… SUV РЅР° СЂС‹РЅРєРµ РїСЂРµРјРёР°Р»СЊРЅС‹С… РІРЅРµРґРѕСЂРѕР¶РЅРёРєРѕРІ',
+                    'РљРѕРјС„РѕСЂС‚РЅС‹Р№ СЃР°Р»РѕРЅ СЃРѕС‡РµС‚Р°РµС‚СЃСЏ СЃ РЅР°СЃС‚РѕСЏС‰РёРјРё РІРЅРµРґРѕСЂРѕР¶РЅС‹РјРё РІРѕР·РјРѕР¶РЅРѕСЃС‚СЏРјРё'
+                ],
+                photos: [
+                    { src: mediaUrl('Toyota%20Land%20Cruiser%20300%204x4%20VXR%202025.jpg'), alt: 'Toyota Land Cruiser 300, РѕСЃРЅРѕРІРЅРѕР№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('Toyota%20Land%20Cruiser%20300%204x4%20VXR%202022.jpg'), alt: 'Toyota Land Cruiser 300, РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅС‹Р№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('Toyota%20Land%20Cruiser%20300%204x4%20ZX%202025%20%284%29.jpg'), alt: 'Toyota Land Cruiser 300, С„СЂРѕРЅС‚Р°Р»СЊРЅС‹Р№ РІРёРґ' }
+                ]
+            },
+            'porsche-cayenne': {
+                badge: 'РљСѓРїРµ-РєСЂРѕСЃСЃРѕРІРµСЂ',
+                status: 'РЎР±Р°Р»Р°РЅСЃРёСЂРѕРІР°РЅРЅР°СЏ СЃРїРѕСЂС‚РёРІРЅР°СЏ РјРѕРґРµР»СЊ',
+                title: 'Porsche Cayenne Coupe',
+                price: '$102,400',
+                lead: 'РЎРїРѕСЂС‚РёРІРЅС‹Р№ РєСЂРѕСЃСЃРѕРІРµСЂ РґР»СЏ С‚РµС…, РєС‚Рѕ С…РѕС‡РµС‚ СЃС‚РёР»СЊ РєСѓРїРµ, РґСЂР°Р№РІ Porsche Рё РєРѕРјС„РѕСЂС‚ РЅР° РєР°Р¶РґС‹Р№ РґРµРЅСЊ.',
+                description: 'Cayenne Coupe РѕР±СЉРµРґРёРЅСЏРµС‚ СЌРјРѕС†РёРё СЃРїРѕСЂС‚РёРІРЅРѕРіРѕ Р±СЂРµРЅРґР° Рё СѓРЅРёРІРµСЂСЃР°Р»СЊРЅРѕСЃС‚СЊ РїРѕР»РЅРѕС†РµРЅРЅРѕРіРѕ РєСЂРѕСЃСЃРѕРІРµСЂР°. РћРЅ СѓРІРµСЂРµРЅРЅРѕ С‡СѓРІСЃС‚РІСѓРµС‚ СЃРµР±СЏ РєР°Рє РІ РґРµР»РѕРІРѕРј РіРѕСЂРѕРґРµ, С‚Р°Рє Рё РІ РґР°Р»СЊРЅРёС… РїРѕРµР·РґРєР°С…, РїСЂРµРґР»Р°РіР°СЏ С‚РѕС‡РЅСѓСЋ СѓРїСЂР°РІР»СЏРµРјРѕСЃС‚СЊ Рё РєР°С‡РµСЃС‚РІРµРЅРЅСѓСЋ РѕС‚РґРµР»РєСѓ.',
+                specs: [
+                    ['Р“РѕРґ', '2023'],
+                    ['Р”РІРёРіР°С‚РµР»СЊ', '3.0 V6 Turbo'],
+                    ['РњРѕС‰РЅРѕСЃС‚СЊ', '353 Р».СЃ.'],
+                    ['РџСЂРѕР±РµРі', '15 200 РєРј'],
+                    ['0-100 РєРј/С‡', '6.0 СЃРµРє'],
+                    ['РџСЂРёРІРѕРґ', 'РџРѕР»РЅС‹Р№']
+                ],
+                details: [
+                    'РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡: 8-СЃС‚СѓРїРµРЅС‡Р°С‚С‹Р№ Tiptronic S',
+                    'РЎРїРѕСЂС‚РёРІРЅС‹Р№ СЃРёР»СѓСЌС‚ Coupe СЃ РїРѕРєР°С‚РѕР№ Р»РёРЅРёРµР№ РєСЂС‹С€Рё',
+                    'РђРґР°РїС‚РёРІРЅР°СЏ РїРѕРґРІРµСЃРєР° Рё РЅРµСЃРєРѕР»СЊРєРѕ СЂРµР¶РёРјРѕРІ РґРІРёР¶РµРЅРёСЏ',
+                    'РџСЂРµРјРёР°Р»СЊРЅР°СЏ РјСѓР»СЊС‚РёРјРµРґРёР° Porsche Communication Management',
+                    'РћС‚Р»РёС‡РЅР°СЏ С€СѓРјРѕРёР·РѕР»СЏС†РёСЏ Рё РїР»РѕС‚РЅР°СЏ, С‚РѕС‡РЅР°СЏ РѕР±СЂР°С‚РЅР°СЏ СЃРІСЏР·СЊ РЅР° СЂСѓР»Рµ'
+                ],
+                features: [
+                    'РЇСЂРєРёР№ РІРЅРµС€РЅРёР№ РІРёРґ Рё СѓР·РЅР°РІР°РµРјС‹Р№ РґРёР·Р°Р№РЅ Р±СЂРµРЅРґР° Porsche',
+                    'РљРѕРјС„РѕСЂС‚РЅС‹Р№ С„РѕСЂРјР°С‚ РґР»СЏ РµР¶РµРґРЅРµРІРЅРѕР№ РµР·РґС‹ РїСЂРё СЃРѕС…СЂР°РЅРµРЅРёРё СЃРїРѕСЂС‚РёРІРЅРѕРіРѕ С…Р°СЂР°РєС‚РµСЂР°',
+                    'Р’С‹СЃРѕРєР°СЏ Р»РёРєРІРёРґРЅРѕСЃС‚СЊ Рё РїСЂРµРјРёР°Р»СЊРЅРѕРµ РїРѕР·РёС†РёРѕРЅРёСЂРѕРІР°РЅРёРµ РјРѕРґРµР»Рё'
+                ],
+                photos: [
+                    { src: mediaUrl('Porsche%20Cayenne%20%282020%29%20%2852721103013%29.jpg'), alt: 'Porsche Cayenne Coupe, Р±РѕРєРѕРІРѕР№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('Porsche%20Cayenne%20%282014%29%20%2852187020383%29.jpg'), alt: 'Porsche Cayenne, С„СЂРѕРЅС‚Р°Р»СЊРЅС‹Р№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('Porsche%20Cayenne.%20%2850918326358%29.jpg'), alt: 'Porsche Cayenne, РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅС‹Р№ СЂР°РєСѓСЂСЃ' }
+                ]
+            },
+            'lexus-lx': {
+                badge: 'Luxury SUV',
+                status: 'РџСЂРµРјРёР°Р»СЊРЅС‹Р№ РІРЅРµРґРѕСЂРѕР¶РЅРёРє РІ РЅР°Р»РёС‡РёРё',
+                title: 'Lexus LX 600',
+                price: '$134,800',
+                lead: 'Р РѕСЃРєРѕС€РЅС‹Р№ РІРЅРµРґРѕСЂРѕР¶РЅРёРє РґР»СЏ С‚РµС…, РєС‚Рѕ С…РѕС‡РµС‚ РёСЃРєР»СЋС‡РёС‚РµР»СЊРЅС‹Р№ РєРѕРјС„РѕСЂС‚ Рё РІРЅСѓС€РёС‚РµР»СЊРЅС‹Р№ Р·Р°РїР°СЃ РїСЂРѕС‡РЅРѕСЃС‚Рё.',
+                description: 'Lexus LX 600 СЃРѕС‡РµС‚Р°РµС‚ СЏРїРѕРЅСЃРєРёР№ РїРѕРґС…РѕРґ Рє РєР°С‡РµСЃС‚РІСѓ, РјРѕС‰РЅС‹Р№ Р±РёС‚СѓСЂР±Рѕ РґРІРёРіР°С‚РµР»СЊ Рё РїСЂРµРґСЃС‚Р°РІРёС‚РµР»СЊСЃРєРёР№ РёРЅС‚РµСЂСЊРµСЂ. Р­С‚РѕС‚ Р°РІС‚РѕРјРѕР±РёР»СЊ РѕС‚Р»РёС‡РЅРѕ РїРѕРґС…РѕРґРёС‚ РґР»СЏ РґР°Р»СЊРЅРёС… РїРѕРµР·РґРѕРє, СЃРµРјРµР№РЅРѕРіРѕ РёСЃРїРѕР»СЊР·РѕРІР°РЅРёСЏ Рё СЃС‚Р°С‚СѓСЃР° С„Р»Р°РіРјР°РЅСЃРєРѕРіРѕ SUV.',
+                specs: [
+                    ['Р“РѕРґ', '2024'],
+                    ['Р”РІРёРіР°С‚РµР»СЊ', '3.5 V6 Twin Turbo'],
+                    ['РњРѕС‰РЅРѕСЃС‚СЊ', '409 Р».СЃ.'],
+                    ['РџСЂРѕР±РµРі', '6 300 РєРј'],
+                    ['РљСЂСѓС‚СЏС‰РёР№ РјРѕРјРµРЅС‚', '650 РќРј'],
+                    ['РџСЂРёРІРѕРґ', 'РџРѕР»РЅС‹Р№']
+                ],
+                details: [
+                    'РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡: 10-СЃС‚СѓРїРµРЅС‡Р°С‚С‹Р№ Р°РІС‚РѕРјР°С‚',
+                    'РћС‚РґРµР»РєР° СЃР°Р»РѕРЅР° РЅР°С‚СѓСЂР°Р»СЊРЅРѕР№ РєРѕР¶РµР№ Рё РјСЏРіРєРёРјРё РјР°С‚РµСЂРёР°Р»Р°РјРё РїСЂРµРјРёСѓРј-СѓСЂРѕРІРЅСЏ',
+                    'РђРґР°РїС‚РёРІРЅР°СЏ РїРѕРґРІРµСЃРєР° Рё РІС‹СЃРѕРєРёР№ РєРѕРјС„РѕСЂС‚ РЅР° РґР°Р»СЊРЅРёС… РјР°СЂС€СЂСѓС‚Р°С…',
+                    'РљСЂСѓРіРѕРІРѕР№ РѕР±Р·РѕСЂ, РїР°РјСЏС‚СЊ СЃРёРґРµРЅРёР№ Рё РЅР°Р±РѕСЂ СЃРѕРІСЂРµРјРµРЅРЅС‹С… Р°СЃСЃРёСЃС‚РµРЅС‚РѕРІ',
+                    'Р‘РѕР»СЊС€РѕР№ Р·Р°РїР°СЃ РїСЂРѕСЃС‚СЂР°РЅСЃС‚РІР° РґР»СЏ РїР°СЃСЃР°Р¶РёСЂРѕРІ Рё Р±Р°РіР°Р¶Р°'
+                ],
+                features: [
+                    'Р¤Р»Р°РіРјР°РЅСЃРєРёР№ SUV СЃ Р°РєС†РµРЅС‚РѕРј РЅР° РєРѕРјС„РѕСЂС‚, СЃС‚Р°С‚СѓСЃ Рё РЅР°РґС‘Р¶РЅРѕСЃС‚СЊ',
+                    'РџРѕРґС…РѕРґРёС‚ РґР»СЏ РґР»РёРЅРЅС‹С… РїСѓС‚РµС€РµСЃС‚РІРёР№ Рё РµР¶РµРґРЅРµРІРЅРѕР№ РїСЂРµРґСЃС‚Р°РІРёС‚РµР»СЊСЃРєРѕР№ СЌРєСЃРїР»СѓР°С‚Р°С†РёРё',
+                    'Р’С‹СЃРѕРєРёР№ СѓСЂРѕРІРµРЅСЊ РѕСЃРЅР°С‰РµРЅРёСЏ СѓР¶Рµ РІ Р±Р°Р·РѕРІРѕР№ РєРѕРЅС„РёРіСѓСЂР°С†РёРё'
+                ],
+                photos: [
+                    { src: mediaUrl('Lexus%20LX%20600%20%282024%29%20%2853626699099%29.jpg'), alt: 'Lexus LX 600, Р±РѕРєРѕРІРѕР№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('Lexus%20LX%20600%20%282024%29%20%2853625472387%29.jpg'), alt: 'Lexus LX 600, РїРµСЂРµРґРЅРёР№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('Lexus%20LX%20600%20%282022%29%20%2852129300534%29.jpg'), alt: 'Lexus LX 600, РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅС‹Р№ СЂР°РєСѓСЂСЃ' }
+                ]
+            },
+            'bmw-x7': {
+                badge: 'Р¤Р»Р°РіРјР°РЅ SUV',
+                status: 'РЎРµРјРёРјРµСЃС‚РЅС‹Р№ РїСЂРµРјРёСѓРј SUV',
+                title: 'BMW X7 xDrive40i',
+                price: '$97,500',
+                lead: 'РџСЂРѕСЃС‚РѕСЂРЅС‹Р№ Рё СЃС‚Р°С‚СѓСЃРЅС‹Р№ SUV РґР»СЏ СЃРµРјСЊРё, РїСѓС‚РµС€РµСЃС‚РІРёР№ Рё РґРµР»РѕРІС‹С… РїРѕРµР·РґРѕРє СЃ РїРѕР»РЅС‹Рј РєРѕРјС„РѕСЂС‚РѕРј.',
+                description: 'BMW X7 xDrive40i РїСЂРµРґР»Р°РіР°РµС‚ СЂРµРґРєРѕРµ СЃРѕС‡РµС‚Р°РЅРёРµ РїСЂРѕСЃС‚РѕСЂРЅРѕРіРѕ С‚СЂС‘С…СЂСЏРґРЅРѕРіРѕ СЃР°Р»РѕРЅР°, РјСЏРіРєРѕР№ СѓРїСЂР°РІР»СЏРµРјРѕСЃС‚Рё Рё СЃРѕРІСЂРµРјРµРЅРЅРѕРіРѕ РґРёР·Р°Р№РЅР°. Р­С‚Рѕ РѕРґРёРЅ РёР· СЃР°РјС‹С… СѓРЅРёРІРµСЂСЃР°Р»СЊРЅС‹С… РїСЂРµРјРёР°Р»СЊРЅС‹С… Р°РІС‚РѕРјРѕР±РёР»РµР№ РґР»СЏ С‚РµС…, РєРѕРјСѓ РЅСѓР¶РµРЅ Р±РѕР»СЊС€РѕР№ СЃР°Р»РѕРЅ Р±РµР· РїРѕС‚РµСЂРё РёРјРёРґР¶Р°.',
+                specs: [
+                    ['Р“РѕРґ', '2023'],
+                    ['Р”РІРёРіР°С‚РµР»СЊ', '3.0 I6 Turbo'],
+                    ['РњРѕС‰РЅРѕСЃС‚СЊ', '381 Р».СЃ.'],
+                    ['РџСЂРѕР±РµРі', '11 100 РєРј'],
+                    ['РњРµСЃС‚', '7'],
+                    ['РџСЂРёРІРѕРґ', 'xDrive']
+                ],
+                details: [
+                    'РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡: 8-СЃС‚СѓРїРµРЅС‡Р°С‚С‹Р№ Steptronic',
+                    'РўСЂРё РїРѕР»РЅРѕС†РµРЅРЅС‹С… СЂСЏРґР° СЃРёРґРµРЅРёР№ Рё Р±РѕР»СЊС€РѕР№ Р·Р°РїР°СЃ РјРµСЃС‚Р° РґР»СЏ РїР°СЃСЃР°Р¶РёСЂРѕРІ',
+                    'РџРЅРµРІРјРѕРїРѕРґРІРµСЃРєР° Рё РІС‹СЃРѕРєРёР№ РєРѕРјС„РѕСЂС‚ РІ РіРѕСЂРѕРґСЃРєРѕРј Рё С‚СЂР°СЃСЃРѕРІРѕРј СЂРµР¶РёРјРµ',
+                    'РџР°РЅРѕСЂР°РјРЅР°СЏ РєСЂС‹С€Р°, РєР°РјРµСЂС‹ РєСЂСѓРіРѕРІРѕРіРѕ РѕР±Р·РѕСЂР° Рё Р°СЃСЃРёСЃС‚РµРЅС‚С‹ РїР°СЂРєРѕРІРєРё',
+                    'РЎРѕРІСЂРµРјРµРЅРЅС‹Р№ С†РёС„СЂРѕРІРѕР№ РёРЅС‚РµСЂС„РµР№СЃ BMW СЃ С€РёСЂРѕРєРёРј РјСѓР»СЊС‚РёРјРµРґРёР№РЅС‹Рј РґРёСЃРїР»РµРµРј'
+                ],
+                features: [
+                    'РџРѕРґС…РѕРґРёС‚ РґР»СЏ Р±РѕР»СЊС€РѕР№ СЃРµРјСЊРё Рё РґР»СЏ РїСЂРµРґСЃС‚Р°РІРёС‚РµР»СЊСЃРєРёС… Р·Р°РґР°С‡',
+                    'РџСЂРµРјРёР°Р»СЊРЅР°СЏ РїРѕСЃР°РґРєР°, РєРѕРјС„РѕСЂС‚ Рё РїСЂРµСЃС‚РёР¶РЅС‹Р№ РІРЅРµС€РЅРёР№ РІРёРґ',
+                    'РЎРѕС‡РµС‚Р°РµС‚ РїСЂРѕСЃС‚РѕСЂРЅС‹Р№ СЃР°Р»РѕРЅ Рё СѓРґРѕР±СЃС‚РІРѕ РµР¶РµРґРЅРµРІРЅРѕР№ СЌРєСЃРїР»СѓР°С‚Р°С†РёРё'
+                ],
+                photos: [
+                    { src: mediaUrl('BMW%20X7.jpg'), alt: 'BMW X7, РѕСЃРЅРѕРІРЅРѕР№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('BMW%20X7%20165429.jpg'), alt: 'BMW X7, СЂР°РєСѓСЂСЃ Сѓ РґРёР»РµСЂР°' },
+                    { src: mediaUrl('BMW%20X7%20165455.jpg'), alt: 'BMW X7, РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅР°СЏ С„РѕС‚РѕРіСЂР°С„РёСЏ' }
+                ]
+            },
+            'range-rover': {
+                badge: 'Luxury Performance',
+                status: 'РџСЂРµРјРёР°Р»СЊРЅС‹Р№ SUV РІ РёРґРµР°Р»СЊРЅРѕРј СЃРѕСЃС‚РѕСЏРЅРёРё',
+                title: 'Range Rover Sport P400',
+                price: '$128,900',
+                lead: 'РЎС‚РёР»СЊРЅС‹Р№ Р±СЂРёС‚Р°РЅСЃРєРёР№ РІРЅРµРґРѕСЂРѕР¶РЅРёРє СЃ Р°РєС†РµРЅС‚РѕРј РЅР° СЃС‚Р°С‚СѓСЃ, РїР»Р°РІРЅРѕСЃС‚СЊ С…РѕРґР° Рё СЃРѕРІСЂРµРјРµРЅРЅСѓСЋ РґРёРЅР°РјРёРєСѓ.',
+                description: 'Range Rover Sport P400 СЃРѕС‡РµС‚Р°РµС‚ РІРёР·СѓР°Р»СЊРЅСѓСЋ СЃС‚СЂРѕРіРѕСЃС‚СЊ, РІС‹СЃРѕРєРёР№ РєРѕРјС„РѕСЂС‚ Рё СЃР±Р°Р»Р°РЅСЃРёСЂРѕРІР°РЅРЅСѓСЋ СѓРїСЂР°РІР»СЏРµРјРѕСЃС‚СЊ. РњРѕРґРµР»СЊ РѕС‚Р»РёС‡РЅРѕ РїРѕРґС…РѕРґРёС‚ РґР»СЏ РєР»РёРµРЅС‚РѕРІ, РєРѕС‚РѕСЂС‹Рј РЅСѓР¶РµРЅ СЃС‚Р°С‚СѓСЃРЅС‹Р№ SUV СЃ РїСЂРµРјРёР°Р»СЊРЅС‹Рј РёРЅС‚РµСЂСЊРµСЂРѕРј Рё РјРѕС‰РЅРѕР№ РіРёР±СЂРёРґРЅРѕР№ РїРѕРґРґРµСЂР¶РєРѕР№.',
+                specs: [
+                    ['Р“РѕРґ', '2024'],
+                    ['Р”РІРёРіР°С‚РµР»СЊ', '3.0 MHEV Turbo'],
+                    ['РњРѕС‰РЅРѕСЃС‚СЊ', '400 Р».СЃ.'],
+                    ['РџСЂРѕР±РµРі', '5 700 РєРј'],
+                    ['0-100 РєРј/С‡', '5.5 СЃРµРє'],
+                    ['РџСЂРёРІРѕРґ', 'РџРѕР»РЅС‹Р№']
+                ],
+                details: [
+                    'РљРѕСЂРѕР±РєР° РїРµСЂРµРґР°С‡: 8-СЃС‚СѓРїРµРЅС‡Р°С‚С‹Р№ Р°РІС‚РѕРјР°С‚',
+                    'РџРЅРµРІРјР°С‚РёС‡РµСЃРєР°СЏ РїРѕРґРІРµСЃРєР° Рё РЅРµСЃРєРѕР»СЊРєРѕ СЂРµР¶РёРјРѕРІ РґРІРёР¶РµРЅРёСЏ',
+                    'РџСЂРµРјРёР°Р»СЊРЅР°СЏ РѕС‚РґРµР»РєР° СЃР°Р»РѕРЅР°, РїР°РЅРѕСЂР°РјРЅР°СЏ РєСЂС‹С€Р° Рё С†РёС„СЂРѕРІР°СЏ Р°СЂС…РёС‚РµРєС‚СѓСЂР°',
+                    'РђРґР°РїС‚РёРІРЅС‹Р№ РєСЂСѓРёР·-РєРѕРЅС‚СЂРѕР»СЊ, РєР°РјРµСЂС‹, РґР°С‚С‡РёРєРё Рё СЃРёСЃС‚РµРјС‹ РїРѕРјРѕС‰Рё РІРѕРґРёС‚РµР»СЋ',
+                    'РњСЏРіРєРѕ-РіРёР±СЂРёРґРЅР°СЏ СЃРёР»РѕРІР°СЏ СѓСЃС‚Р°РЅРѕРІРєР° СЃ С…РѕСЂРѕС€РёРј РѕС‚РєР»РёРєРѕРј Рё РІС‹СЃРѕРєРѕР№ РїР»Р°РІРЅРѕСЃС‚СЊСЋ'
+                ],
+                features: [
+                    'РРґРµР°Р»РµРЅ РґР»СЏ РєР»РёРµРЅС‚РѕРІ, РєРѕС‚РѕСЂС‹Рµ С†РµРЅСЏС‚ СЃС‚СЂРѕРіРёР№ СЃРѕРІСЂРµРјРµРЅРЅС‹Р№ РґРёР·Р°Р№РЅ Рё РїСЂРµРјРёР°Р»СЊРЅС‹Р№ СЃС‚Р°С‚СѓСЃ',
+                    'РљРѕРјС„РѕСЂС‚РµРЅ РІ РіРѕСЂРѕРґРµ, РЅР° С‚СЂР°СЃСЃРµ Рё РІ Р·Р°РіРѕСЂРѕРґРЅС‹С… РїРѕРµР·РґРєР°С…',
+                    'Р‘СЂРёС‚Р°РЅСЃРєРёР№ С…Р°СЂР°РєС‚РµСЂ СЃ СѓРІРµСЂРµРЅРЅРѕР№ СѓРїСЂР°РІР»СЏРµРјРѕСЃС‚СЊСЋ Рё РІС‹СЃРѕРєРѕР№ РїРѕСЃР°РґРєРѕР№'
+                ],
+                photos: [
+                    { src: mediaUrl('Range%20Rover%20Sport%20%282024%29%20%2853986825574%29.jpg'), alt: 'Range Rover Sport P400, РѕСЃРЅРѕРІРЅРѕР№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('Range%20Rover%20Sport.jpg'), alt: 'Range Rover Sport, РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅС‹Р№ СЂР°РєСѓСЂСЃ' },
+                    { src: mediaUrl('Range-Rover-Sport.JPG'), alt: 'Range Rover Sport, РµС‰С‘ РѕРґРЅР° С„РѕС‚РѕРіСЂР°С„РёСЏ' }
+                ]
+            }
+        };
+
+        let modalGallerySwiper = null;
+        let previousFocusedElement = null;
+
+        if (heroShowcase) {
+            new Swiper(heroShowcase, {
+                loop: true,
+                speed: 900,
+                grabCursor: true,
+                autoplay: {
+                    delay: 3800,
+                    disableOnInteraction: false
+                },
+                pagination: {
+                    el: '.hero-swiper-pagination',
+                    clickable: true
+                },
+                navigation: {
+                    nextEl: '.hero-swiper-next',
+                    prevEl: '.hero-swiper-prev'
+                }
+            });
+        }
+
+        if (catalogShowcase) {
+            new Swiper(catalogShowcase, {
+                loop: true,
+                speed: 750,
+                grabCursor: true,
+                spaceBetween: 16,
+                slidesPerView: 1.02,
+                pagination: {
+                    el: '.catalog-swiper-pagination',
+                    clickable: true
+                },
+                navigation: {
+                    nextEl: '.catalog-swiper-next',
+                    prevEl: '.catalog-swiper-prev'
+                },
+                breakpoints: {
+                    420: {
+                        slidesPerView: 1.08
+                    },
+                    640: {
+                        slidesPerView: 1.28,
+                        spaceBetween: 18
+                    },
+                    900: {
+                        slidesPerView: 2,
+                        spaceBetween: 20
+                    },
+                    1200: {
+                        slidesPerView: 3
+                    }
+                }
+            });
+        }
+
+        const renderSpecCards = (items) =>
+            items.map(([label, value]) => `
+                <div class="car-modal-spec-item">
+                    <span>${label}</span>
+                    <strong>${value}</strong>
+                </div>
+            `).join('');
+
+        const renderListItems = (items) =>
+            items.map((item) => `<li>${item}</li>`).join('');
+
+        const renderGallerySlides = (photos, title) =>
+            photos.map((photo, index) => `
+                <div class="swiper-slide">
+                    <figure class="car-modal-photo">
+                        <img src="${photo.src}" alt="${photo.alt}" loading="lazy">
+                        <figcaption>${title} В· С„РѕС‚Рѕ ${index + 1}</figcaption>
+                    </figure>
+                </div>
+            `).join('');
+
+        const renderGalleryAngleSlides = (photos) =>
+            photos.map((photo) => `
+                <div class="swiper-slide">
+                    <figure class="car-modal-photo">
+                        <img src="${photo.src}" alt="${photo.alt}" loading="lazy">
+                        <figcaption>${photo.alt}</figcaption>
+                    </figure>
+                </div>
+            `).join('');
+
+        const openCarModal = (carId, opener = null) => {
+            const car = carCatalog[carId];
+
+            if (!car || !carModal) {
+                return;
+            }
+
+            previousFocusedElement = opener || document.activeElement;
+
+            modalBadge.textContent = car.badge;
+            modalStatus.textContent = car.status;
+            modalTitle.textContent = car.title;
+            modalPrice.textContent = car.price;
+            modalLead.textContent = car.lead;
+            modalSpecs.innerHTML = renderSpecCards(car.specs);
+            modalDescription.textContent = car.description;
+            modalDetails.innerHTML = renderListItems(car.details);
+            modalFeatures.innerHTML = renderListItems(car.features);
+            modalGalleryWrapper.innerHTML = renderGalleryAngleSlides(car.photos);
+
+            if (modalGallerySwiper) {
+                modalGallerySwiper.destroy(true, true);
+                modalGallerySwiper = null;
+            }
+
+            carModal.classList.add('is-open');
+            carModal.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('modal-open');
+
+            requestAnimationFrame(() => {
+                modalGallerySwiper = new Swiper('.car-modal-gallery', {
+                    loop: car.photos.length > 1,
+                    speed: 700,
+                    spaceBetween: 16,
+                    pagination: {
+                        el: '.car-modal-pagination',
+                        clickable: true
+                    },
+                    navigation: {
+                        nextEl: '.car-modal-next',
+                        prevEl: '.car-modal-prev'
+                    }
+                });
+
+                if (carModalClose) {
+                    carModalClose.focus();
+                }
+            });
+        };
+
+        const closeCarModal = () => {
+            if (!carModal || !carModal.classList.contains('is-open')) {
+                return;
+            }
+
+            carModal.classList.remove('is-open');
+            carModal.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('modal-open');
+
+            if (modalGallerySwiper) {
+                modalGallerySwiper.destroy(true, true);
+                modalGallerySwiper = null;
+            }
+
+            modalGalleryWrapper.innerHTML = '';
+
+            if (previousFocusedElement instanceof HTMLElement) {
+                previousFocusedElement.focus();
+            }
+        };
+
+        carCards.forEach((card) => {
+            card.addEventListener('click', (event) => {
+                if (event.target.closest('.btn-card')) {
+                    return;
+                }
+
+                openCarModal(card.dataset.carId, card);
+            });
+
+            card.addEventListener('keydown', (event) => {
+                if (event.key !== 'Enter' && event.key !== ' ') {
+                    return;
+                }
+
+                if (event.target.closest('.btn-card')) {
+                    return;
+                }
+
+                event.preventDefault();
+                openCarModal(card.dataset.carId, card);
+            });
+        });
+
+        document.querySelectorAll('.btn-card').forEach((button) => {
+            button.addEventListener('click', (event) => {
+                event.stopPropagation();
+            });
+        });
+
+        document.querySelectorAll('[data-close-modal]').forEach((element) => {
+            element.addEventListener('click', closeCarModal);
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                closeCarModal();
+            }
+        });
+    </script>
+</body>
+</html>
+
+
